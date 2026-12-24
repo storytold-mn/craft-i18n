@@ -338,7 +338,7 @@
 	Insert Blank Frame	Хоосон кадр оруулах
 	Delete Frame	Кадрыг устгах
 	Duplicate Frame	Кадрыг хувилах
-	Frame from Layers	Давхаргуудаас кадр үүсгэх
+	Frame from Layers	Давхаргуудаас хүрээ үүсгэх
 	Video Frames to Layers…	Видеоны кадруудыг давхарга болгох…
 	Rasterize	Растр болгох
 	Rasterize Type	Текстийг растр болгох
@@ -351,7 +351,7 @@
 	Select Linked Layers	Холбоостой давхаргуудыг сонгох
 	Merge Layers	Давхаргуудыг нэгтгэх
 	Merge Down	Доош нэгтгэх
-	Merge Visible	Харагдаж буйг нэгтгэх
+	Merge Visible	Харагдаж буй давхаргуудыг нэгтгэх
 	Stamp Visible	Харагдаж буйг шинэ давхаргад нэгтгэх
 	Stamp Down	Доод давхаргад хуулж нэгтгэх
 	Flatten Image	Зургийг нэг давхарга болгох
@@ -618,7 +618,7 @@
 	Pattern Preview	Хээг урьдчилан харах
 	Brush Preview	Багсыг урьдчилан харах
 	Mesh	Торон
-	Edit Pins	Засварлах зүү
+	Edit Pins	Засварын зүү
 	Document Bounds	Баримт бичгийн хязгаар
 	Show Extras Options…	Нэмэлт сонголтуудыг харуулах…
 	Rulers	Шугамууд
@@ -658,7 +658,7 @@
 	Delete Workspace…	Ажлын орчныг устгах…
 	Reset Workspace	Ажлын орчныг анхны төлөвт оруулах
 	Reset Tool	Хэрэгслийг анхны төлөвт оруулах
-	Reset All Tools	Бүх хэрэгслийг дахин тохируулах
+	Reset All Tools	Бүх хэрэгслийг анхны төлөвт оруулах
 	Reset all tools to their default settings?	Бүх хэрэгслийг анхдагч тохиргоонд нь оруулах уу?
 	Lock Workspace	Ажлын орчныг түгжих
 	Theme	Загвар
@@ -748,8 +748,8 @@
 	Add space after paragraph	Догол мөрийн дараа зай нэмэх
 	Add space before paragraph	Догол мөрийн өмнө зай нэмэх
 	Add to Sample	Дээж дээр нэмэх
-	Add to selection  ({key})	Сонголтонд нэмэх ({key})
-	Adjust for Zoom	Томруулахад тохируулна уу
+	Add to selection  ({key})	Сонголтод нэмэх ({key})
+	Adjust for Zoom	Харагдацын масштабад тохируулах
 	Adjustment visible	Тохируулга харагдаж байна
 	Adobe RGB (1998) compatible	Adobe RGB (1998) нийцтэй
 	Align and Distribute	Зэрэгцүүлж жигд хуваарилах
@@ -842,8 +842,8 @@
 	Change To:	Өөрчлөх:
 	Channel Mixer	Суваг холигч
 	Channel:	Суваг:
-	Check All Layers	Бүх давхаргыг шалгана уу
-	Check Spelling	Зөв бичгийн дүрмийг шалгана уу
+	Check All Layers	Бүх давхаргыг шалгах
+	Check Spelling	Зөв бичгийн дүрэм шалгах
 	Clarity	Бичил ялгарал
 	Clear All	Бүгдийг арилгах
 	Clear Override	Дарж бичихийг арилгах
@@ -917,7 +917,7 @@
 	Create new shape from the current path	Одоогийн замаас шинэ дүрс үүсгэх
 	Create new snapshot	Шинэ агшин зураг үүсгэх
 	Create new style (from the selected type)	Сонгосон текстээс шинэ хэв маяг үүсгэх
-	Create new style from the selected layer	Сонгосон давхаргаас шинэ загвар үүсгэнэ үү
+	Create new style from the selected layer	Сонгосон давхаргаас шинэ хэв маяг үүсгэх
 	Create new tool preset	Хэрэгслийн бэлэн тохиргоо үүсгэх
 	Crop Factor	Тайралтын коэффициент
 	Ctrl	Ctrl
@@ -1050,7 +1050,7 @@
 	Foreground to Background	Үндсэн өнгөнөөс дэвсгэр өнгө рүү
 	Foreground/Background Jitter	Үндсэн/дэвсгэр өнгөний санамсаргүй хэлбэлзэл
 	Format	Формат
-	Frame from Layers…	Давхаргуудаас кадр үүсгэх…
+	Frame from Layers…	Давхаргуудаас хүрээ үүсгэх…
 	Free	Чөлөөтэй
 	Full Spherical	Бүрэн бөмбөрцөг
 	Fuzziness:	Бүрхэг байдал:
@@ -1151,7 +1151,7 @@
 	Maintain aspect ratio	Өргөн, өндрийн харьцааг хадгалах
 	Marker Size	Тэмдэглэгээний хэмжээ
 	Mask All	Бүгдэд маск тавих
-	Mask Options	Маскийн сонголтууд
+	Mask Options	Маскын тохиргоо
 	Masking	Маск хийх
 	Master	Бүх өнгө
 	Matte	Матт
@@ -1299,14 +1299,14 @@
 	Remove Planes	Хавтгайнуудыг арилгах
 	Remove Tool	Арилгах хэрэгсэл
 	Remove stop	Өнгөний цэгийг арилгах
-	Remove variable	Хувьсагчийг устгана уу
+	Remove variable	Хувьсагчийг устгах
 	Rename	Нэрийг өөрчлөх
 	Rename Group…	Бүлгийн нэрийг өөрчлөх…
 	Rename Layer…	Давхаргын нэрийг өөрчлөх…
 	Rename Tool Preset…	Хэрэгслийн бэлэн тохиргооны нэрийг өөрчлөх…
 	Rename…	Нэрийг өөрчлөх…
 	Resample	Пикселийн тоог дахин тооцоолох
-	Reset All to Defaults	Бүгдийг өгөгдмөл рүү дахин тохируулна уу
+	Reset All to Defaults	Бүх тохиргоог анхны төлөвт оруулах
 	Import Shortcuts…	Гарын товчлол импортлох…
 	Load a keyboard shortcut set saved as .kys	.kys гэж хадгалсан гарын товчлолыг ачаална уу
 	Imported {n} shortcuts from {file}. Click OK to keep them.	{file}-с {n} товчлол импортлов. Хадгалахын тулд ОК дарна уу.
@@ -1319,8 +1319,8 @@
 	Don't Import	Импортлох хэрэггүй
 	The keyboard shortcut set was not imported: {error}	Гарын товчлолыг импортлоогүй: {error}
 	Reset Section	Хэсгийг дахин тохируулах
-	Reset Transform	Өөрчлөлтийг дахин тохируулах
-	Reset to defaults	Өгөгдмөл рүү буцаах
+	Reset Transform	Хувиргалтыг анхны төлөвт оруулах
+	Reset to defaults	Анхны тохиргоог сэргээх
 	Resolution	Нягтрал
 	Resolution:	Нягтрал:
 	Restore All	Бүгдийг сэргээх
@@ -1362,14 +1362,14 @@
 	Selective	Сонгомол
 	Selective Color	Сонгомол өнгө
 	Send the selected pin backward	Сонгосон зүүг хойшлуулах
-	Set additional smoothing options	Нэмэлт тэгшлэх сонголтыг тохируулна уу
+	Set additional smoothing options	Жигдрүүлэлтийн нэмэлт тохиргоог өөрчлөх
 	Set background color	Дэвсгэр өнгийг тохируулах
 	Set foreground color	Үндсэн өнгийг тохируулах
-	Set painting symmetry options	Будгийн тэгш хэмийн сонголтыг тохируулна уу
+	Set painting symmetry options	Тэгш хэмтэй зурах тохиргоог өөрчлөх
 	Symmetry Off	Тэгш хэмийг унтраах
 	Set shape fill type	Дүрсний дүүргэлтийн төрлийг сонгох
 	Set shape stroke type	Дүрсний хүрээний төрлийг сонгох
-	Set the text color	Текстийн өнгийг тохируулна уу
+	Set the text color	Текстийн өнгийг тохируулах
 	Shadows	Сүүдэр
 	Shape:	Дүрс:
 	Sharpening	Тодруулга
@@ -1674,7 +1674,7 @@
 	Recent	Саяхны файлууд
 	Rectangle Tool	Тэгш өнцөгтийн хэрэгсэл
 	Rectangular Marquee Tool	Тэгш өнцөгт сонголтын хэрэгсэл
-	Reds	Улаанууд
+	Reds	Улаан
 	Reflected	Тольдсон
 	Sample: foreground colour	Дээж авах өнгө — Үндсэн өнгө
 	Sampled Colors	Дээж авсан өнгө
@@ -1682,7 +1682,7 @@
 	Save Pixel Aspect Ratio	Пикселийн харьцааг хадгалах
 	Scattering	Сарнил
 	Scratch Sizes	Түр ажлын дискний хэрэглээ
-	Select Data Points	Өгөгдлийн цэгүүдийг сонгоно уу
+	Select Data Points	Өгөгдлийн цэгүүдийг сонгох
 	Selection	Сонголт
 	SemiBold	Хагас бүдүүн
 	Shadows up to:	Сүүдрийн дээд хязгаар:
@@ -1721,7 +1721,7 @@
 	Web Most Common	Хамгийн түгээмэл вэб
 	WebP (lossless)	WebP (алдагдалгүй)
 	Wet Edges	Нойтон ирмэг
-	Yellows	Шарууд
+	Yellows	Шар
 	Zoom Tool	Томруулах хэрэгсэл
 	{name} Properties	{name} шинж чанарууд
 	Revert “{name}” to the last saved version? Your changes will be lost.	"{name}"-г хамгийн сүүлд хадгалсан хувилбар руу буцаах уу? Таны өөрчлөлтүүд алга болно.
@@ -2014,11 +2014,11 @@
 	Mix Jitter	Холилтын санамсаргүй хэлбэлзэл
 	Show the layer mask as an overlay	Давхаргын маскыг давхарлан харуулах
 	Toggle visibility	Харагдах байдлыг асаах/унтраах
-	Unlink the mask from the layer	Маскийг давхаргаас салга
-	Link the mask to the layer	Маскийг давхаргатай холбоно уу
+	Unlink the mask from the layer	Маскыг давхаргаас салгах
+	Link the mask to the layer	Маскыг давхаргатай холбох
 	Gradient	Градиент
 	Gradient Options	Градиент сонголтууд
-	Align with layer	Давхаргатай зэрэгцүүлнэ
+	Align with layer	Давхаргатай зэрэгцүүлэх
 	Reset Alignment	Зэрэгцүүлэлтийг анхны төлөвт оруулах
 	Centre the gradient (offset 0, 0)	Градиентыг голлуулах (шилжилт 0, 0)
 	Gradient Editor	Градиент засварлагч
@@ -2038,7 +2038,7 @@
 	Stroke path with brush	Замын дагуу багсаар зурах
 	Load path as a selection	Сонголт болгон замыг ачаалах
 	Make work path from selection	Сонголтоос ажлын зам үүсгэх
-	Add vector mask	Вектор маск нэмнэ үү
+	Add vector mask	Вектор маск нэмэх
 	Create new path	Шинэ зам үүсгэх
 	Delete path	Замыг устгах
 	Delete vector mask	Вектор маск устгах
@@ -2110,7 +2110,7 @@
 	Quick Selection	Шуурхай сонголт
 	Magnetic Lasso	Соронзон лассо
 	History Brush	Түүхийн багс
-	Art History Brush	Түүхээс уран зургаар сэргээх багс
+	Art History Brush	Түүхийн уран багс
 	Pattern Stamp	Хээний тамга
 	Spot Healing	Толбо засах
 	Red Eye	Улаан нүд
@@ -2309,7 +2309,7 @@
 	Update Layer Comp	Давхаргын хувилбарыг шинэчлэх
 	Restore last viewed comp	Сүүлд үзсэн давхаргын хувилбарыг сэргээх
 	Method	Арга
-	Select All Layers	Бүх давхаргыг сонгоно уу
+	Select All Layers	Бүх давхаргыг сонгох
 	Keep proportions	Пропорцийг хадгал
 	Interpolation	Интерполяци
 	Author	Зохиогч
@@ -2373,7 +2373,7 @@
 	Compatibility	Нийцтэй байдал
 	Mac OS	Mac OS
 	Unix	Unix
-	Include ICC Profile	ICC профайлыг оруулна уу
+	Include ICC Profile	ICC профайл оруулах
 	Error File	Алдааны файл
 	Stop For Errors	Алдаа гарвал зогсоох
 	Log Errors To File	Алдааг файлд бүртгэх
@@ -2488,7 +2488,7 @@
 	Technology Previews…	Туршилтын боломжууд…
 	Background from Layer	Давхаргаас дэвсгэр үүсгэх
 	Add a mask  (from the selection; ⌥ inverts)	Маск нэмэх (сонголтоос; ⌥ урвуу)
-	Add to selection  (⇧)	Сонголтонд нэмэх (⇧)
+	Add to selection  (⇧)	Сонголтод нэмэх (⇧)
 	Airbrush: keeps painting while the pointer rests.	Будаг шүршигч нь заагч хөдөлгөөнгүй үед ч будсаар байна.
 	Click the first point or press ↵ to close · Esc cancels	Эхний цэгийг товших эсвэл ↵ дарж битүүлэх · Esc дарж цуцлах
 	Click to add a point · drag off or ⌘/Ctrl-click or Delete to remove	Товшиж цэг нэмэх · Гадагш чирэх, ⌘/Ctrl дарж товших эсвэл Delete дарж арилгах
@@ -2554,7 +2554,7 @@
 	CPU / Compatibility	CPU / нийцтэй байдал
 	Automatic uses GPU acceleration when available and falls back to CPU rendering on errors.	Автомат нь GPU хурдатгалыг боломжтой үед ашигладаг бөгөөд алдаа гарсан тохиолдолд CPU-ийн дүрслэл рүү буцдаг.
 	Switched to CPU rendering	CPU дүрслэл рүү шилжсэн
-	GPU acceleration could not continue. Your documents are unchanged.	GPU хурдатгал үргэлжлүүлж чадсангүй. Таны бичиг баримт өөрчлөгдөөгүй байна.
+	GPU acceleration could not continue. Your documents are unchanged.	GPU хурдатгалыг үргэлжлүүлэх боломжгүй боллоо. Таны баримтууд өөрчлөгдөөгүй.
 	PhotoCraft is using the CPU image compositor. The window may still use your graphics adapter.	PhotoCraft нь CPU-ийн дүрс нэгтгэгчийг ашиглаж байна. Цонх таны график адаптерийг ашигласан хэвээр байж магадгүй.
 	Retry GPU requires a restart. Save your work first.	GPU-г дахин ашиглаж үзэхийн тулд программыг дахин эхлүүлэх шаардлагатай. Эхлээд ажлаа хадгална уу.
 	Keep Using CPU	CPU-г үргэлжлүүлэн ашиглах
@@ -2628,12 +2628,12 @@ cameraRaw	Whites	Цагаан хэсэг
 	Save cancelled	Хадгалахыг цуцалсан
 	Style {name} saved	“{name}” хэв маягийг хадгаллаа
 	Make Default	Өгөгдмөл болгох
-	Reset to Default	Өгөгдмөл рүү дахин тохируулна уу
+	Reset to Default	Анхны тохиргоонд буцаах
 	Couldn't place {name}: {error}	{name}-г байрлуулж чадсангүй: {error}
 	Full-resolution preview unavailable	Бүрэн нарийвчлалтай урьдчилан харах боломжгүй
 	Magnetic Lasso Tool	Соронзон лассо хэрэгсэл
 	Frequency	Давтамж
-	Use tablet pressure to change pen width	Үзэгний өргөнийг өөрчлөхийн тулд таблет даралтыг ашиглана уу
+	Use tablet pressure to change pen width	Үзэгний даралтаар зураасны өргөнийг өөрчлөх
 	About	Тухай
 	Contributors	Оролцогчид
 	Models	Хиймэл оюуны загварууд
@@ -2683,7 +2683,7 @@ cameraRaw	Whites	Цагаан хэсэг
 	Fill color	Дүүргэлтийн өнгө
 	Color Picker (Stroke Color)	Өнгө сонгогч (хүрээний өнгө)
 	Stroke color	Хүрээний өнгө
-	Pick screen color	Дэлгэцийн өнгийг сонгоно уу
+	Pick screen color	Дэлгэцээс өнгө сонгох
 	Sample a pixel anywhere on the screen	Дэлгэцийн хаана ч байсан пикселийн дээж авах
 	Click to pick · Esc to cancel	Товшиж сонгох · Esc дарж цуцлах
 	Pick a screen pixel or press Esc to cancel	Дэлгэцээс пиксел сонгох эсвэл Esc дарж цуцална уу
@@ -2696,7 +2696,7 @@ cameraRaw	Whites	Цагаан хэсэг
 	Custom Pattern:	Дурын хээ:
 	Foreground Color	Үндсэн өнгө
 	Color…	Өнгө…
-	50% Gray	50% Саарал
+	50% Gray	50% саарал
 	{size} (was {old})	{size} ({old} байсан)
 	Cone	Конус
 	Cone (Inverted)	Конус (урвуу)
@@ -2724,10 +2724,10 @@ cameraRaw	Whites	Цагаан хэсэг
 	Click a red pupil to neutralize it	Улаан хүүхэн харааг саармагжуулахын тулд товшино уу
 	open source	нээлттэй эх
 	…and {n} more	…болон {n} бусад
-	Eyedroppers:	Өнгөний дусаагуурууд:
-	Set Black Point	Хар цэгийг тохируулна уу
+	Eyedroppers:	Өнгө дээжлэгчид:
+	Set Black Point	Хар цэгийг тохируулах
 	Set Neutral Gray Point	Саармаг саарал цэгийг тохируулах
-	Set White Point	Цагаан цэгийг тохируулна уу
+	Set White Point	Цагаан цэгийг тохируулах
 	Unavailable in this color mode	Энэ өнгөний горимд боломжгүй
 	Selection Preview:	Сонголтыг урьдчилан харах:
 	Black Matte	Хар дэвсгэр
@@ -2810,7 +2810,7 @@ fontWeight	Italic	Налуу
 	Color Picker (Crop Shield Color)	Өнгө сонгогч (тайралтын гаднах халхавчийн өнгө)
 	From Center	Төвөөс
 	Link radii	Радиусуудыг холбох
-	Star Ratio:	Оддын харьцаа:
+	Star Ratio:	Одны радиусын харьцаа:
 	Create Rectangle	Тэгш өнцөгт үүсгэх
 	Create Ellipse	Зууван үүсгэх
 	Create Triangle	Гурвалжин үүсгэх
@@ -2859,8 +2859,8 @@ fontWeight	Italic	Налуу
 	Higher values follow only edges that contrast sharply with their surroundings	Илүү өндөр утгууд нь зөвхөн хүрээлэн буй орчинтойгоо эрс ялгаатай ирмэгийг дагадаг
 	How often fastening points are placed by themselves	Цэгийг автоматаар бэхлэх давтамж
 	Appearance Settings…	Гадаад төрхийн тохиргоо…
-	Add to favorites	Дуртай зүйлд нэмнэ үү
-	Remove from favorites	Дуртай зүйлсээс хас
+	Add to favorites	Дуртай зүйлсэд нэмэх
+	Remove from favorites	Дуртай зүйлсээс хасах
 cameraData	Make	Үйлдвэрлэгч
 cameraData	Model	Загвар
 cameraData	Date Taken	Авсан огноо
@@ -2870,7 +2870,7 @@ cameraData	ISO Speed	ISO мэдрэмж
 cameraData	Focal Length	Фокусын урт
 cameraData	Focal Length (35 mm)	Фокусын урт (35 мм)
 cameraData	Lens	Линз
-	Activate Panel	Самбарыг идэвхжүүл
+	Activate Panel	Самбарыг идэвхжүүлэх
 	Change Panel Group	Самбарын бүлгийг өөрчлөх
 	Change Panel Layout	Самбарын байршлыг өөрчлөх
 	Close Panel	Самбарыг хаах
@@ -2943,7 +2943,7 @@ cameraData	Lens	Линз
 	Clear Brush Strokes	Багсны зураасыг арилгах
 	Show rulers	Шугамуудыг харуулах
 	Click to place · Alt-click or drag off-canvas to remove	Товшиж байрлуулах · Alt дарж товших эсвэл зотонгоос гадагш чирж арилгах
-	No document open	Нээлттэй бичиг баримт байхгүй
+	No document open	Нээлттэй баримт алга
 	{n} of {max} sample points	Дээжлэх цэг: {max}-с {n}
 layerLabel	No Color	Өнгөгүй
 	Preferences…	Тохиргоо…
@@ -3002,7 +3002,7 @@ layerLabel	No Color	Өнгөгүй
 	Page Setup…	Хуудасны тохиргоо…
 	Reset Preferences	Анхдагч тохиргоог сэргээх
 	Documentation	Баримт бичиг
-	Check for Updates	Шинэчлэлтүүдийг шалгана уу
+	Check for Updates	Шинэчлэлт шалгах
 	Loading…	Ачааж байна…
 	Processing…	Боловсруулж байна…
 	Saving…	Хадгалж байна…
@@ -3712,7 +3712,7 @@ layerLabel	No Color	Өнгөгүй
 	Move Layer	Давхаргыг зөөх
 	Rectangular Selection	Тэгш өнцөгт сонголт
 	Reorder Layer	Давхаргыг дахин эрэмбэлэх
-	Select Layer	Давхаргыг сонгоно уу
+	Select Layer	Давхарга сонгох
 	Set Colors	Өнгө тохируулах
 	Switch Foreground and Background Colors	Үндсэн болон дэвсгэр өнгийг солих
 	Target	Зорилтот
@@ -4005,8 +4005,8 @@ shape	Appearance	Харагдах байдал
 	Exported {n} files	{n} файл экспортлов
 	A brush preset with this name already exists	Ийм нэртэй багсны бэлэн тохиргоо байна
 	Action playback stopped	Үйлдлийг тоглуулахыг зогсоосон
-	Add Mask to Selection	Сонголтонд маск нэмнэ үү
-	Add Open Files	Нээлттэй файлуудыг нэмнэ үү
+	Add Mask to Selection	Сонголтод маск нэмэх
+	Add Open Files	Нээлттэй файлуудыг нэмэх
 	Add to Dictionary	Толь бичигт нэмэх
 	All shortcuts reset to Photoshop defaults.	Бүх товчлолыг Photoshop өгөгдмөл болгож шинэчилнэ.
 	Allow Continue	Үргэлжлүүлэхийг зөвшөөр
@@ -4026,7 +4026,7 @@ shape	Appearance	Харагдах байдал
 	Clear Brush Controls	Багсны удирдлагын тохиргоог арилгах
 	Color Indicates:	Өнгө нь:
 	Copy Texture to Other Tools	Бүтцийг бусад хэрэгсэлд хуулах
-	Create Smart Object after Loading Layers	Давхаргыг ачаалсны дараа ухаалаг объект үүсгэнэ үү
+	Create Smart Object after Loading Layers	Давхаргуудыг ачаалсны дараа ухаалаг объект үүсгэх
 	Default Photoshop Size	Өгөгдмөл Photoshop Хэмжээ
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · {commit} commits · Esc cancels	Чирж тайрах хүрээ зурах · Дотроос нь чирж зөөх · Ирмэгээс чирж хэмжээг өөрчлөх ({ratio} харьцааг хадгалах, {centre} төвөөс өөрчлөх) · Зурахдаа Space дарж зөөх · {commit} батлах · Esc цуцлах
 	Drag to pan · Scroll to zoom · Double-click to fit	Чирж харагдацыг зөөх · Гүйлгэж томруулах, багасгах · Давхар товшиж багтаах
@@ -4039,9 +4039,9 @@ shape	Appearance	Харагдах байдал
 	Import .GRD	Импорт .GRD
 	Import Photoshop brushes (.abr)	Photoshop багс импортлох (.abr)
 	Include Color	Өнгө оруулах
-	Include Tool Settings	Хэрэгслийн тохиргоог оруулна уу
+	Include Tool Settings	Хэрэгслийн тохиргоог оруулах
 	Ink Characteristics	Бэхний шинж чанар
-	Insert Stop…	Тулгуур цэг оруулах…
+	Insert Stop…	Түр зогсолт оруулах…
 	Intersect Mask with Selection	Маск, сонголтын огтлолцлыг авах
 	Load Actions…	Үйлдлийг ачаалах…
 	Load Settings…	Тохиргоог ачаалах…
@@ -4057,7 +4057,7 @@ shape	Appearance	Харагдах байдал
 	Paper Width	Цаасны өргөн
 	Pick Color From Image	Зургаас өнгө сонгох
 	R g b	R g b
-	Reset All Locked Settings	Бүх түгжигдсэн тохиргоог дахин тохируулна уу
+	Reset All Locked Settings	Түгжээтэй бүх тохиргоог анхны төлөвт оруулах
 	Save Actions…	Үйлдлийг хадгалах…
 	Save Settings…	Тохиргоог хадгалах…
 	Save Set…	Багцыг хадгалах…
@@ -4080,7 +4080,7 @@ shape	Appearance	Харагдах байдал
 	Source2 Channel	2-р эхийн суваг
 	Source2 Invert	2-р эхийг урвуулах
 	Step {step} is waiting for its dialog	{step} алхам нь харилцах цонхыг хүлээж байна
-	Subtract Mask from Selection	Сонголтоос маск хасна
+	Subtract Mask from Selection	Сонголтоос маск хасах
 	Use:	Ашиглах:
 	Vertical Distortion	Босоо гажуудал
 	{message} ({note})	{message} ({note})
@@ -4260,7 +4260,7 @@ layerLabel	Magenta	Ягаан
 	Thumbnail Size	Өнгөц зургийн хэмжээ
 	Use Default Masks on Fill Layers	Дүүргэлтийн давхаргад анхдагч маск ашиглах
 	Expand New Effects	Шинэ эффектүүдийг дэлгэх
-	Add “copy” to Copied Layers and Groups	Хуулбарласан давхарга болон бүлгүүдэд "хуулбар" нэмнэ үү
+	Add “copy” to Copied Layers and Groups	Хувилсан давхарга болон бүлгийн нэрд «хуулбар» гэж нэмэх
 	Preview on canvas when reordering layers	Давхаргыг дахин эрэмбэлэх үед зотон дээр урьдчилан харах
 	Show layer mask badges	Давхаргын маск тэмдгийг харуулах
 	Blending Options ({filter})	Холих сонголтууд ({filter})
@@ -4367,7 +4367,7 @@ layerLabel	Magenta	Ягаан
 	Merged Layers	Нэгтгэсэн давхаргууд
 	Damaged Photoshop document	Гэмтсэн Photoshop баримт
 	The document “{name}” may be damaged.	“{name}” баримт бичиг гэмтсэн байж болзошгүй.
-	Some layers, pixels or masks could not be read. Do you want to continue opening it?	Зарим давхарга, пиксел эсвэл маск уншиж чадсангүй. Та үүнийг үргэлжлүүлэн нээхийг хүсч байна уу?
+	Some layers, pixels or masks could not be read. Do you want to continue opening it?	Зарим давхарга, пиксел эсвэл маскыг уншиж чадсангүй. Файлыг үргэлжлүүлэн нээх үү?
 	If you continue, saving over the original may permanently discard unreadable data. Save a copy to keep the original.	Үргэлжлүүлээд эх файлыг дарж хадгалбал уншиж чадаагүй өгөгдөл бүрмөсөн алдагдаж болзошгүй. Эх файлыг хэвээр үлдээхийн тулд хуулбар хадгална уу.
 	Alt-click a plane to set the clone source	Alt дарж хавтгай дээр товшоод хувилах эх цэгийг сонгоно уу
 	Too many clone strokes: apply Vanishing Point first	Хувилах багсны зураас хэт олон байна. Эхлээд Алслалтын цэгийн өөрчлөлтийг хэрэгжүүлнэ үү
@@ -4406,7 +4406,7 @@ layerLabel	Magenta	Ягаан
 	Grayscale Ramp	Саарал өнгөний шатлал
 	Current Colors	Одоогийн өнгө
 	Make Ramp Web Safe	Өнгөний шатлалыг вэбэд тохирох өнгөөр хязгаарлах
-	Art History Brush Tool	Түүхээс уран зургаар сэргээх багс
+	Art History Brush Tool	Түүхийн уран багс
 	Tight Short	Нягт богино зураас
 	Tight Medium	Нягт дунд зураас
 	Tight Long	Нягт урт зураас
@@ -4420,8 +4420,8 @@ layerLabel	Magenta	Ягаан
 	Show Favorite Fonts	Дуртай фонтуудыг харуулах
 	No favorite fonts yet: click the star beside a font to add it.	Дуртай фонтууд хараахан алга: үсгийн хажууд байрлах од дээр дарж нэмээрэй.
 	Favorite fonts	Дуртай фонтууд
-	Add to Favorites	Дуртай зүйлс рүү нэмнэ үү
-	Remove from Favorites	Дуртай зүйлсээс устгана уу
+	Add to Favorites	Дуртай зүйлсэд нэмэх
+	Remove from Favorites	Дуртай зүйлсээс хасах
 	Show All Fonts	Бүх фонтыг харуулах
 	All Classes	Бүх ангилал
 	Blackletter	Готик бичиг
@@ -4471,7 +4471,7 @@ layerLabel	Magenta	Ягаан
 	Current Layer:	Одоогийн давхарга:
 	The path was kept as the Work Path	Замыг Ажлын зам болгон хадгалсан
 	The path was discarded	Замыг устгасан
-	Select Layer Under Cursor	Курсорын доорх давхаргыг сонгоно уу
+	Select Layer Under Cursor	Заагчийн доорх давхаргыг сонгох
 	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click to delete.	Зурган дээр чирж хязгаарлалт нэмнэ. Хэвтээ эсвэл босоо болгохын тулд Shift дарна. Баруун товчоор дарж устгана.
 	CPU Rendering	CPU-ийн дүрслэл
 	Calculating…	Тооцож байна…
@@ -4555,7 +4555,7 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	New Document…	Шинэ баримт бичиг…
 	Open Document…	Баримт бичгийг нээх…
 	Consolidate All to Here	Бүгдийг энд нэгтгэ
-	Move to New Window	Шинэ цонх руу шилжих
+	Move to New Window	Шинэ цонх руу зөөх
 	Reveal in Explorer	Explorer дээр харуулах
 	Plugins…	Нэмэлт өргөтгөлүүд…
 	Embed Linked	Холбоостой объектыг суулгах
@@ -4597,7 +4597,7 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Website	Вэбсайт
 	A frame supports affine transforms; select its image for perspective transforms	Хүрээ нь аффин хувиргалт дэмжинэ. Алслалтыг өөрчлөхийн тулд хүрээн дэх зургийг сонгоно уу
 	A frame supports affine transforms; select its image to warp it	Хүрээ нь аффин хувиргалт дэмжинэ. Муруйлгахын тулд хүрээн дэх зургийг сонгоно уу
-	Convert to Frame…	Хүрээ рүү хөрвүүлэх…
+	Convert to Frame…	Хүрээ болгох…
 	Create a new custom frame	Шинэ захиалгат хүрээ үүсгэх
 	Create a new polygonal frame	Шинэ олон өнцөгт хүрээ үүсгэ
 	Create a new triangular frame	Шинэ гурвалжин хүрээ үүсгэ
@@ -4687,11 +4687,11 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Set 20	20-р багц
 	PhotoCraft Updates	PhotoCraft шинэчлэлтүүд
 	Checking for updates…	Шинэчлэлтүүдийг шалгаж байна…
-	Open Download Page	Татаж авах хуудсыг нээнэ үү
+	Open Download Page	Татаж авах хуудсыг нээх
 	PhotoCraft is up to date.	PhotoCraft-ийн хамгийн сүүлийн хувилбарыг ашиглаж байна.
 	Could not check for updates.	Шинэчлэлтүүдийг шалгаж чадсангүй.
 	Updates have not been checked yet.	Шинэчлэлтүүдийг хараахан шалгаагүй байна.
-	Check Again	Дахин шалгана уу
+	Check Again	Дахин шалгах
 	Installed version: {version}	Суулгасан хувилбар: {version}
 	PhotoCraft {version} is available.	PhotoCraft {version} хувилбар гарлаа.
 	Release Notes	Хувилбарын тэмдэглэл
@@ -4760,12 +4760,12 @@ cameraRaw	Canceled {label}	{label} цуцлагдсан
 @plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed	{what}: зургийн нөөцийн {n} гаралтыг үүсгэж чадсангүй|{what}: зургийн нөөцийн {n} гаралтыг үүсгэж чадсангүй
 	Minimize Panel	Самбарыг багасгах
 	Close Other Panels in Group	Бүлгийн бусад самбаруудыг хаах
-	Open Panel in Own Window	Самбарыг өөрийн цонхонд нээнэ үү
+	Open Panel in Own Window	Самбарыг тусдаа цонхонд нээх
 	Arrange Panels	Самбаруудыг зохион байгуулах
 	Fill from History	Түүхээс дүүргэх
 	Target Layer Mask	Зорилтот давхаргын маск
 	Load Luminosity	Гэрэлтэлтийг ачаалах
-	Add Path to Selection	Сонголтод зам нэмнэ үү
+	Add Path to Selection	Сонголтод зам нэмэх
 	Subtract Path from Selection	Сонголтоос замыг хас
 	A command was canceled or stopped during batch processing. Continue with the next file or stop?	Багц боловсруулах явцад тушаалыг цуцалсан эсвэл зогсоосон. Дараагийн файлаар үргэлжлүүлэх үү эсвэл зогсоох уу?
 	Allow Tool Recording	Хэрэгслийн бичлэг хийхийг зөвшөөрөх
@@ -4813,12 +4813,12 @@ cameraRaw	Canceled {label}	{label} цуцлагдсан
 	Select an action step first.	Эхлээд үйлдлийн алхмыг сонгоно уу.
 	Selected Slices	Сонгосон зүсмэлүүд
 	Set flow rate for stroke	Багсны зураасны будгийн урсгалыг тохируулах
-	Set font size	Үсгийн хэмжээг тохируулна уу
-	Set font style	Үсгийн хэв маягийг тохируулна уу
+	Set font size	Үсгийн хэмжээг тохируулах
+	Set font style	Үсгийн хэв маягийг тохируулах
 	Set opacity for stroke	Багсны зураасны тунгалаг бус байдлыг тохируулах
 	Set smoothing for stroke\nUse higher values to reduce the shakiness of brush strokes	Багсны зураасыг жигдрүүлэх хэмжээг тохируулах\nЗураасны чичиргээг багасгахын тулд утгыг нэмнэ үү
-	Set symmetry options for Painting	Будгийн тэгш хэмийн сонголтыг тохируулна уу
-	Set text color	Текстийн өнгийг тохируулна уу
+	Set symmetry options for Painting	Тэгш хэмтэй зурах тохиргоог өөрчлөх
+	Set text color	Текстийн өнгийг тохируулах
 	Set the brush angle	Багсны өнцгийг тохируулах
 	Smoothing Options	Жигдрүүлэх тохиргоо
 	The Record Again command changed.	Дахин бичих команд өөрчлөгдсөн.
@@ -4958,3 +4958,725 @@ cameraRaw	Canceled {label}	{label} цуцлагдсан
 	burn tool	бараантуулах хэрэгсэл
 	px	px
 	smudge tool	нялгах хэрэгсэл
+	%	%
+	% of height	өндрийн хувь
+	% of width	өргөний хувь
+	'{name}' appears more than once in the first line.	Эхний мөрд «{name}» нэгээс олон удаа орсон байна.
+	1. Select the images to process	1. Боловсруулах зургаа сонгоно уу
+	16 Bit	16 бит
+	16 Bits	16 бит
+	16bit	16 бит
+	2. Select location to save processed images	2. Боловсруулсан зургийг хадгалах байршлаа сонгоно уу
+	24bit	24 бит
+	3. File Type	3. Файлын төрөл
+	32 Bit	32 бит
+	32 Bits	32 бит
+	32bit	32 бит
+	3DLUT File	3D LUT файл
+	4. Preferences	4. Тохиргоо
+	50% gray	50% саарал
+	8 Bit	8 бит
+	8 Bits	8 бит
+	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.	Дэвсгэр давхаргыг зөөх, дарааллыг нь өөрчлөх, холих горим болон тунгалаг бус байдлыг нь тохируулах боломжгүй. Эдгээрийг өөрчлөхийн тулд энгийн давхарга болгоно уу.
+	A Save Images is still running	Зургуудыг хадгалж дуусаагүй байна
+	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.	Ийм өргөн илүү гаргалттай бол тайрсны дараа зураг үлдэхгүй. Өргөнийг {limit} {unit} буюу түүнээс бага болгоно уу.
+	A brush preset keeps everything such a tool preset keeps, and also shows a stroke preview and can be sorted into groups.	Багсны бэлэн тохиргоонд хэрэгслийн бэлэн тохиргооны бүх мэдээлэл хадгалагдана. Мөн багсны зураасыг урьдчилан харж, тохиргоог бүлэглэж болно.
+	A brush preset keeps the brush tip and its settings and is listed in the Brushes panel.	Багсны бэлэн тохиргоо нь багсны үзүүр болон тохиргоог хадгална. Үүнийг Багс самбараас олно.
+	A connected scanner or camera is not found either; importing through WIA is not available in this version.	Холбогдсон сканнер эсвэл камер олдсонгүй. Энэ хувилбарт WIA-аар импортлох боломжгүй.
+	A custom shape is placed from its preset	Дурын дүрсийг бэлэн загвараас нь байрлуулна
+	A haptics-supporting device, Windows 11 build 28000 or later, and the Windows setting for Haptic Signals must all be present.	Чичиргээ дэмждэг төхөөрөмж, Windows 11-ийн 28000 буюу түүнээс хойших хувилбар шаардлагатай. Мөн Windows-ийн Haptic Signals тохиргоог идэвхжүүлнэ үү.
+	A light touch already paints strongly.	Зөөлөн дарсан ч тод будна.
+	A line with arrowheads can't be shorter than {w} px or thinner than {h} px.	Сумны үзүүртэй шугамын урт дор хаяж {w} пиксел, зузаан нь дор хаяж {h} пиксел байх ёстой.
+	A menu set file was not read: {error}	Цэсийн багцын файлыг уншиж чадсангүй. {error}
+	A tool preset keeps the tool together with its options.	Хэрэгслийн бэлэн тохиргоо нь хэрэгслийг сонголтуудынх нь хамт хадгална.
+	A tool preset with this name already exists	Ийм нэртэй хэрэгслийн бэлэн тохиргоо байна
+	AI Blend into Scene	Хиймэл оюунаар орчинд нь уусгах
+	AI Fill…	Хиймэл оюунаар дүүргэх…
+	AI agents may not use PhotoCraft now. Let them in Preferences › AI Integrations, then ask the agent here.	Одоогоор хиймэл оюуны агентууд PhotoCraft ашиглах эрхгүй байна. Тохиргоо › Хиймэл оюуны холболт хэсэгт зөвшөөрөл өгөөд энд агентад хүсэлтээ дахин тавина уу.
+	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.	Claude зэрэг хиймэл оюуны программ энэ цонхонд баримт нээж, засаж, хадгалах боломжтой. Зөвхөн энэ компьютер дээрх программ холбогдож болно.
+	Abstract	Хийсвэр
+	Abstract Profile	Хийсвэр профайл
+	Action `{action}` was not saved: its step {step} duplicates a layer into an artboard, which an Actions file can't hold	«{action}» үйлдлийг хадгалсангүй. {step} алхамд давхаргыг ажлын самбар руу хувилдаг бөгөөд үйлдлийн файлд ийм алхам хадгалах боломжгүй
+	Active Layers	Идэвхтэй давхаргууд
+	Actual Size	Бодит хэмжээ
+	Actual Size uses Screen Resolution because the display's physical size is unavailable	Дэлгэцийн бодит хэмжээг тодорхойлох боломжгүй тул бодит хэмжээгээр харуулахдаа дэлгэцийн нягтралын тохиргоог ашиглана
+	Actual Size uses the display's physical resolution	Бодит хэмжээгээр харуулахдаа дэлгэцийн бодит нягтралыг ашиглана
+	Add Anchor Point tool	Зангилаа нэмэх хэрэгсэл
+	Add Frame to Layer	Давхаргад хүрээ нэмэх
+	Add Mask To Selection	Сонголтод маск нэмэх
+	Add Noise Layer…	Шуугиан нэмэх давхарга…
+	Add Pin	Зүү нэмэх
+	Add Transparency Mask	Тунгалаг байдлын маск нэмэх
+	Add Variable	Хувьсагч нэмэх
+	Add artboard	Ажлын самбар нэмэх
+	Add from device	Төхөөрөмжөөс нэмэх
+	Add image	Зураг нэмэх
+	Add or generate images	Зураг нэмэх эсвэл үүсгэх
+	Add the default gradients to the end of the gradient presets?	Градиентын бэлэн тохиргооны жагсаалтын төгсгөлд анхдагч градиентуудыг нэмэх үү?
+	Add the files to load	Ачаалах файлуудаа нэмнэ үү
+	Add to brushed area	Багсаар будсан хэсэгт нэмэх
+	Add to mask	Маскад нэмэх
+	Add to mask areas to apply adjustment to more of the image	Зургийн илүү өргөн хэсэгт тохируулга хийхийн тулд маскын хамрах хүрээг нэмнэ үү
+	Added Order	Нэмсэн дараалал
+	Adds an anchor point to a path.	Замд зангилаа нэмнэ.
+	Adds crispness to the area you paint over.	Багсаар зурсан хэсгийг тодруулна.
+	Adds or removes color saturation where you paint.	Будсан хэсгийн өнгөний ханалтыг нэмнэ эсвэл бууруулна.
+	Adds text that runs across the page.	Хэвтээ текст нэмнэ.
+	Adds text that runs down the page.	Босоо текст нэмнэ.
+	Adds, moves and resizes artboards.	Ажлын самбар нэмэх, зөөх, хэмжээг нь өөрчлөхөд ашиглана.
+	Adjust spacing to fit	Багтаахын тулд зайг тохируулах
+	Adjust the degree of diffusion	Тархалтын хэмжээг тохируулах
+	Adjust the text selection box to include up to 3 lines of text.	Текст сонгох хүрээг гурван мөр хүртэлх текст багтахаар тохируулна уу.
+	Adjustment Brush tool	Тохируулгын багс
+	Adjustment Composite	Тохируулгын нийлмэл дүрс
+	Adjustment:	Тохируулга:
+	Agent	Агент
+	Airbrush Pressure Flow	Даралтаар урсгалыг тохируулах шүршигч
+	Airbrush Soft	Зөөлөн шүршигч
+	Align Layers to Selection	Давхаргуудыг сонголттой зэрэгцүүлэх
+	Align with Layer	Давхаргатай зэрэгцүүлэх
+	All Paths	Бүх зам
+	All Visible Layers	Харагдаж буй бүх давхарга
+	Also process images in nested source folders	Эх хавтасны дэд хавтаснууд дахь зургийг мөн боловсруулах
+	Alternate patterns	Ээлжлэх хээ
+	Alternate {n} of {count}	Нийт {count} хувилбараас {n}
+	Always Show Guides	Чиглүүлэх шугамыг үргэлж харуулах
+	Always use sidecar XMP files	Тусдаа XMP файлыг үргэлж ашиглах
+	An integer between 1 and 5000 is required. Closest value inserted.	1–5000 хооронд бүхэл тоо оруулна уу. Хамгийн ойр утгыг сонголоо.
+	An integer between 1% and 100% is required. Closest value inserted.	1%–100% хооронд бүхэл тоо оруулна уу. Хамгийн ойр утгыг сонголоо.
+	Angle and roundness	Өнцөг ба дугуйралт
+	Angle from path	Замын дагуух өнцөг
+	Another file operation is active in this folder. Try again when it finishes.	Энэ хавтаст өөр файлын үйлдэл явагдаж байна. Дуусмагц дахин оролдоно уу.
+	Answer the layer warning to continue	Үргэлжлүүлэхийн тулд давхаргын тухай анхааруулгад хариулна уу
+	Answer the open question first, then add the tool preset again.	Эхлээд нээлттэй асуултад хариулаад хэрэгслийн бэлэн тохиргоог дахин нэмнэ үү.
+	Answer the open question first, then append the default gradients again.	Эхлээд нээлттэй асуултад хариулаад анхдагч градиентуудыг дахин нэмнэ үү.
+	Append Default Gradients	Анхдагч градиентуудыг нэмж оруулах
+	Append Default Gradients…	Анхдагч градиентуудыг нэмж оруулах…
+	Append Default Patterns…	Анхдагч хээнүүдийг нэмж оруулах…
+	Apply Previous Settings	Өмнөх тохиргоог хэрэгжүүлэх
+	Approved	Зөвшөөрсөн
+	Aquas	Усан цэнхэр
+	Art History Brush tool	Түүхийн уран багс
+	Artboard Names	Ажлын самбарын нэрс
+	Artboard tool	Ажлын самбарын хэрэгсэл
+	At Least	Хамгийн багадаа
+	At Most	Хамгийн ихдээ
+	Background Eraser tool	Дэвсгэр арилгах баллуур
+	Bit Depth	Битийн гүн
+	Blend Text Colors Using Gamma	Текстийн өнгийг гамма ашиглан холих
+	Blur Layer	Бүдгэрүүлэх давхарга
+	Blur More Layer	Илүү бүдгэрүүлэх давхарга
+	Blur tool	Бүдгэрүүлэх хэрэгсэл
+	Bow	Нум
+	Box Blur Layer…	Дөрвөлжин цөмөөр бүдгэрүүлэх давхарга…
+	Brush Leash	Багсны хөтлөх шугам
+	Brush Leash Color	Багсны хөтлөх шугамын өнгө
+	Brush Leash Color:	Багсны хөтлөх шугамын өнгө:
+	Brush Preset	Багсны бэлэн тохиргоо
+	Brush Preview Color	Багсны урьдчилсан дүрсний өнгө
+	Brush Tip Outline	Багсны үзүүрийн хүрээ
+	Brush group deleted.	Багсны бүлгийг устгалаа.
+	Brush strength follows pen pressure evenly.	Үзэгний даралт ихсэх тусам багсны үйлчлэл жигд нэмэгдэнэ.
+	Brush tip preview	Багсны үзүүрийг урьдчилан харах
+	Brush tip preview unavailable	Багсны үзүүрийг урьдчилан харах боломжгүй
+	Brush tips	Багсны үзүүрүүд
+	Brush tool	Багсны хэрэгсэл
+	Brushed area	Багсаар будсан хэсэг
+	Brushes (*.abr)	Багс (*.abr)
+	Burn tool	Бараантуулах хэрэгсэл
+	CMYK	CMYK
+	Camera	Камер
+	Cancel any current edits	Одоогийн засварыг цуцлах
+	Cancel could not take back the replacements: other changes came after them.	Орлуулсны дараа өөр өөрчлөлт хийсэн тул орлуулалтыг буцааж чадсангүй.
+	Cancel current crop operation	Одоогийн тайралтыг цуцлах
+	Cannot erase to history because the source history state has no matching layer.	Түүхээс сонгосон төлөвт харгалзах давхарга алга. Тухайн төлөвт буцааж баллуурдах боломжгүй.
+	Canvas Color	Зотонгийн өнгө
+	Canvas Extension	Зотонг өргөтгөх
+	Canvas Extension Color	Зотонгийн нэмсэн хэсгийн өнгө
+	Canvas Texture	Зотонгийн бүтэц
+	Canvas menu	Зотонгийн цэс
+	Capture Date	Зураг авсан огноо
+	Channel Options	Сувгийн сонголтууд
+	Check All	Бүгдийг тэмдэглэх
+	Check None	Бүх тэмдэглэгээг арилгах
+	Choose a file type that supports this document's colour mode and bit depth.	Энэ баримтын өнгөний горим болон битийн гүнийг дэмждэг файлын төрөл сонгоно уу.
+	Choose...	Сонгох...
+	Clarity and dehaze	Бичил ялгарал ба манан арилгах
+	Clarity and dehaze…	Бичил ялгарал ба манан арилгах…
+	Clear Formats	Форматуудыг арилгах
+	Clear Tools	Хэрэгслүүдийг цэвэрлэх
+	Click to choose a new background color.	Дэвсгэрийн шинэ өнгө сонгохын тулд товшино уу.
+	Click to choose a new foreground color	Үндсэн өнгийг шинээр сонгохын тулд товшино уу
+	Click to choose a new foreground color; Shift, Alt and Ctrl add options.	Үндсэн өнгийг сонгохын тулд товшино уу. Shift, Alt, Ctrl товчоор нэмэлт сонголтуудыг ашиглана.
+	Click to choose a new foreground color; Shift, Option and Command add options.	Үндсэн өнгийг сонгохын тулд товшино уу. Shift, Option, Command товчоор нэмэлт сонголтуудыг ашиглана.
+	Click to delete the color sampler.	Өнгөний дээжийг устгахын тулд товшино уу.
+	Click to place a new color sampler.	Өнгөний шинэ дээж авах цэгт товшино уу.
+	Click to place the selection's points; Shift, Alt and Ctrl add options.	Сонголтын цэгүүдийг байрлуулахын тулд товшино уу. Shift, Alt, Ctrl товчоор нэмэлт сонголтуудыг ашиглана.
+	Click to place the selection's points; Shift, Option and Command add options.	Сонголтын цэгүүдийг байрлуулахын тулд товшино уу. Shift, Option, Command товчоор нэмэлт сонголтуудыг ашиглана.
+	Click to refresh object finder.	Объектыг дахин илрүүлэхийн тулд товшино уу.
+	Click to set the first fastening point; Shift, Alt and Ctrl add options.	Эхний бэхлэх цэгийг байрлуулахын тулд товшино уу. Shift, Alt, Ctrl товчоор нэмэлт сонголтуудыг ашиглана.
+	Click to set the first fastening point; Shift, Option and Command add options.	Эхний бэхлэх цэгийг байрлуулахын тулд товшино уу. Shift, Option, Command товчоор нэмэлт сонголтуудыг ашиглана.
+	Click to zoom in, or drag a marquee to zoom to that area.  Alt and Ctrl give more options.	Томруулахын тулд товших эсвэл хүссэн хэсгээ чирж хүрээлнэ үү. Alt, Ctrl товчоор нэмэлт сонголтуудыг ашиглана.
+	Click to zoom in, or drag a marquee to zoom to that area.  Option and Command give more options.	Томруулахын тулд товших эсвэл хүссэн хэсгээ чирж хүрээлнэ үү. Option, Command товчоор нэмэлт сонголтуудыг ашиглана.
+	Click to zoom out. Alt and Ctrl give more options.	Жижигрүүлэхийн тулд товшино уу. Alt, Ctrl товчоор нэмэлт сонголтуудыг ашиглана.
+	Click to zoom out. Option and Command give more options.	Жижигрүүлэхийн тулд товшино уу. Option, Command товчоор нэмэлт сонголтуудыг ашиглана.
+	Clipping	Гэрэл, сүүдрийн мэдээлэл алдагдах
+	Clone Stamp tool	Хувилах тамга
+	Clone source	Хувилах эх үүсвэр
+	Close All Other Groups	Бусад бүх бүлгийг хаах
+	Close This Group	Энэ бүлгийг хаах
+	Close the Color Picker first.	Эхлээд өнгө сонгох цонхыг хаана уу.
+	Close the current confirmation before changing modes.	Горим солихын өмнө баталгаажуулах цонхыг хаана уу.
+	Close the end-of-search message to continue	Үргэлжлүүлэхийн тулд хайлт дууссан тухай мэдэгдлийг хаана уу
+	Close the open dialog before opening a history copy.	Түүхийн хуулбарыг нээхийн өмнө нээлттэй харилцах цонхыг хаана уу.
+	Color Balance reset. Midtones selected.	Өнгөний тэнцвэрийг анхны төлөвт оруулж, дунд өнгийг сонголоо.
+	Color Handling	Өнгөний удирдлага
+	Color Label	Өнгөт шошго
+	Color Picker (Satin Color)	Өнгө сонгогч (торгомсог гялбааны өнгө)
+	Color Replacement tool	Өнгө солих хэрэгсэл
+	Color Sampler tool	Өнгөний дээжийн хэрэгсэл
+	Color Swatch Name	Өнгөний дээжийн нэр
+	Color and vibrance	Өнгө ба өнгөний эрчим
+	Color and vibrance…	Өнгө ба өнгөний эрчим…
+	Color marks masked areas	Масктай хэсгийг өнгөөр тэмдэглэнэ
+	Color marks selected areas	Сонгосон хэсгийг өнгөөр тэмдэглэнэ
+	Color randomness	Өнгөний санамсаргүй өөрчлөлт
+	Color samplers	Өнгөний дээжүүд
+	Color to use for out of gamut image areas	Өнгөний хамрах хүрээнээс гарсан хэсгийг тэмдэглэх өнгө
+	Content-Aware Move tool	Агуулгад тохируулан зөөх хэрэгсэл
+	Control	Хяналт
+	Convert Point and Paragraph Text	Цэгэн болон догол мөрийн текстийг хооронд нь хөрвүүлэх
+	Convert Point tool	Зангилаа хувиргах хэрэгсэл
+	Convert to Dynamic Text	Динамик текст болгох
+	Convert to Frame	Хүрээ болгох
+	Copy Edit Settings	Засварын тохиргоог хуулах
+	Copy SVG	SVG хуулах
+	Copy Shape Attributes	Дүрсний шинж чанарыг хуулах
+	Could not create a new sampler because the maximum number of samplers is {max}.	Хамгийн ихдээ {max} дээж авах боломжтой тул шинэ дээж нэмсэнгүй.
+	Could not define the custom shape because the current path is empty.	Одоогийн зам хоосон тул дурын дүрс үүсгэж чадсангүй.
+	Could not open "{name}" because PhotoCraft does not recognize this type of file.	PhotoCraft энэ төрлийн файлыг танихгүй тул «{name}» файлыг нээж чадсангүй.
+	Could not open the Image Processor settings file.	Зураг боловсруулагчийн тохиргооны файлыг нээж чадсангүй.
+	Could not parse the file contents as a data set.	Файлын агуулгыг өгөгдлийн багц болгон уншиж чадсангүй.
+	Could not read Image Processor settings: {error}	Зураг боловсруулагчийн тохиргоог уншиж чадсангүй. {error}
+	Could not use Free Transform because the layer has no bounds to transform.	Давхаргад хувиргах талбай байхгүй тул чөлөөт хувиргалт хийх боломжгүй.
+	Could not use the Content-Aware Move tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Агуулгад тохируулан зөөх хэрэгсэл индекст өнгөтэй зураг дээр ажиллахгүй. Засахын тулд RGB горимд хөрвүүлнэ үү.
+	Could not use the Content-Aware Move tool because the layer is locked.	Давхарга түгжээтэй тул агуулгад тохируулан зөөх боломжгүй.
+	Could not use the Content-Aware Move tool because the selected area is empty.	Сонгосон хэсэг хоосон тул агуулгад тохируулан зөөх боломжгүй.
+	Could not use the Content-Aware Move tool because the target layer is hidden.	Засах давхаргыг нуусан тул агуулгад тохируулан зөөх боломжгүй.
+	Could not use the background eraser because it does not work with 32 bit per channel images (convert image to 8 or 16 bit per channel to edit).	Дэвсгэр арилгах баллуур нэг сувагт 32 биттэй зураг дээр ажиллахгүй. Засахын тулд нэг сувагт 8 эсвэл 16 биттэй болгон хөрвүүлнэ үү.
+	Could not use the background eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Дэвсгэр арилгах баллуур бит зураг дээр ажиллахгүй. Засахын тулд саарал өнгөний горимд хөрвүүлнэ үү.
+	Could not use the brush tool because the target channel is hidden.	Засах сувгийг нуусан тул багс ашиглах боломжгүй.
+	Could not use the gradient tool because the pixels in a type layer cannot be edited without first rasterizing the layer.	Текстийн давхаргын пикселийг засахын тулд эхлээд давхаргыг растр болгож, дараа нь градиент хэрэгслийг ашиглана уу.
+	Could not use the gradient tool because the smart object is not directly editable.	Ухаалаг объектыг шууд засах боломжгүй тул градиент хэрэгслийг ашиглаж чадсангүй.
+	Could not use the patch tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Нөхөөс хэрэгсэл индекст өнгөтэй зураг дээр ажиллахгүй. Засахын тулд RGB горимд хөрвүүлнэ үү.
+	Could not use the patch tool because the layer is locked.	Давхарга түгжээтэй тул нөхөөс хэрэгсэл ашиглах боломжгүй.
+	Could not use the patch tool because the selected area is empty.	Сонгосон хэсэг хоосон тул нөхөөс хэрэгсэл ашиглах боломжгүй.
+	Could not use the patch tool because the target layer is hidden.	Засах давхаргыг нуусан тул нөхөөс хэрэгсэл ашиглах боломжгүй.
+	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Алслалтыг засаж тайрах хэрэгсэл бит зураг дээр ажиллахгүй. Засахын тулд саарал өнгөний горимд хөрвүүлнэ үү.
+	Could not use the perspective crop tool because the center point is not correctly placed or the corners are not properly selected.	Төв цэгийг буруу байрлуулсан эсвэл булангуудыг буруу сонгосон тул алслалтыг засаж тайрах боломжгүй.
+	Could not use the perspective crop tool because the image contains unsupported layers types.	Зурагт дэмждэггүй төрлийн давхарга байгаа тул алслалтыг засаж тайрах боломжгүй.
+	Could not use the spot healing brush because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Толбо засах багс индекст өнгөтэй зураг дээр ажиллахгүй. Засахын тулд RGB горимд хөрвүүлнэ үү.
+	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.	Сонгох объект олдсонгүй. Объект хэт жижиг эсвэл ирмэг нь хангалттай ялгарахгүй байж магадгүй.
+	Couldn't find the text	Текст олдсонгүй
+	Count tool	Тоолох хэрэгсэл
+	Crop & Geometry	Тайралт ба геометр
+	Crop tool	Тайрах хэрэгсэл
+	Curvature Pen tool	Муруйн үзэг хэрэгсэл
+	Custom Shape tool	Дурын дүрсний хэрэгсэл
+	Custom Subset	Өөрийн сонгосон хэсэг
+	Customize Save Dialog File Formats	Хадгалах цонхны файлын форматыг тохируулах
+	Customize Save Dialog File Formats…	Хадгалах цонхны файлын форматыг тохируулах…
+	Customize Toolbar	Хэрэгслийн самбарыг тохируулах
+	Darken Amount:	Бараантуулах хэмжээ:
+	Dashed Lines	Тасархай шугамууд
+	Data Sets as Files stopped: the document changed while the question was open	Асуултын цонх нээлттэй байхад баримт өөрчлөгдсөн тул өгөгдлийн багцуудыг файл болгон хадгалахыг зогсоолоо
+	Delete Anchor Point tool	Зангилаа устгах хэрэгсэл
+	Delete Crop Preset	Тайралтын бэлэн тохиргоог устгах
+	Delete Gradient…	Градиентыг устгах…
+	Delete Pattern…	Хээг устгах…
+	Delete Pin	Зүү устгах
+	Delete Pixel Aspect Ratio	Пикселийн харьцааг устгах
+	Delete Pixel Aspect Ratio…	Пикселийн харьцааг устгах…
+	Delete the current set of menus	Одоогийн цэсийн багцыг устгах
+	Delete the group “{group}” and its brushes?	«{group}» бүлгийг багснуудтай нь хамт устгах уу?
+	Delete the group “{group}” and its contents or delete only the group?	«{group}» бүлгийг агуулгатай нь хамт устгах уу, эсвэл зөвхөн бүлгийг устгах уу?
+	Delete the tool preset "{name}"?	«{name}» хэрэгслийн бэлэн тохиргоог устгах уу?
+	Delete this adjustment layer.	Энэ тохируулгын давхаргыг устгах.
+	Despeckle Layer	Жижиг толбо арилгах давхарга
+	Digits:	Цифр:
+	Dimensions	Хэмжээ
+	Direct Selection tool	Зангилаа сонгох хэрэгсэл
+	Disable Format	Форматыг идэвхгүй болгох
+	Disable Layer Effects	Давхаргын эффектийг идэвхгүй болгох
+	Disable Shortcuts for Hidden Toolbar Extras	Хэрэгслийн самбарт нуусан нэмэлт хэрэгслүүдийн гарын товчлолыг идэвхгүй болгох
+	Disable Vector Mask	Вектор маскыг идэвхгүй болгох
+	Disable mask	Маскыг идэвхгүй болгох
+	Discard	Өөрчлөлтийг орхих
+	Dock	Бэхлэх
+	Document Per Artboard	Ажлын самбар бүрийг тусдаа баримт болгох
+	Document Tab	Баримтын таб
+	Documents must be saved before they can be merged.	Баримтуудыг нэгтгэхийн өмнө хадгална уу.
+	Documents saved: {saved}	Хадгалсан баримтын тоо: {saved}
+	Documents saved: {saved}. Not saved: {unsaved}	Хадгалсан баримтын тоо: {saved}. Хадгалаагүй: {unsaved}
+	Don't Crop	Тайрахгүй
+	Don't Enlarge	Томруулахгүй
+	Don't Flatten	Нэг давхарга болгохгүй
+	Don't Replace	Орлуулахгүй
+	Duplicate Artboard	Ажлын самбарыг хувилах
+	Duplicate Group	Бүлгийг хувилах
+	Duplicate Group…	Бүлгийг хувилах…
+	Duplicate layer	Давхаргыг хувилах
+	Duplicate:	Хувилах:
+	Dust & Scratches Layer…	Тоос, зураас арилгах давхарга…
+	Edit Adjustment…	Тохируулгыг засах…
+	Edit settings copied	Засварын тохиргоог хууллаа
+	Edited	Зассан
+	Ellipse tool	Зуувангийн хэрэгсэл
+	Elliptical Marquee tool	Зууван сонголтын хэрэгсэл
+	Emboss Layer…	Товойлгон сийлэх давхарга…
+	Enable Format	Форматыг идэвхжүүлэх
+	Enable Layer Effects	Давхаргын эффектийг идэвхжүүлэх
+	Enable mask	Маскыг идэвхжүүлэх
+	Enable quiet mode	Чимээгүй горимыг идэвхжүүлэх
+	Enhance edge	Ирмэгийг сайжруулах
+	Eraser tool	Баллуур
+	Exactly	Яг тэнцүү
+	Exit Quick Mask Mode	Шуурхай маскын горимоос гарах
+	Export Data Sets as Files	Өгөгдлийн багцуудыг файл болгон экспортлох
+	Export Layers To Files	Давхаргуудыг тусдаа файл болгон экспортлох
+	Export Paths to File	Замуудыг файл руу экспортлох
+	Export Selected Artboards	Сонгосон ажлын самбаруудыг экспортлох
+	Export Selected Brushes…	Сонгосон багснуудыг экспортлох…
+	Export Selected Gradients…	Сонгосон градиентуудыг экспортлох…
+	Export Selected Patterns…	Сонгосон хээнүүдийг экспортлох…
+	Export files to an assets folder next to the current document	Файлуудыг одоогийн баримттай нэг хавтас дахь нөөцийн дэд хавтас руу экспортлох
+	Export the mockup to a different file to preserve the editable original.	Засварлах боломжтой эх хувийг хадгалахын тулд загварыг өөр файл руу экспортолно уу.
+	Exported the lookup table	Хөрвүүлэх хүснэгтийг экспортоллоо
+	Exported to {file}	{file} файл руу экспортоллоо
+	Exposure needs an RGB or Grayscale document (this one is {mode})	Гэрэл авалтыг тохируулахад RGB эсвэл саарал өнгөний горим шаардлагатай. Одоогийн горим нь {mode}
+	Eyedropper tool	Өнгө дээжлэх хэрэгсэл
+	Eyedroppers	Өнгө дээжлэгчид
+	File Extension	Файлын өргөтгөл
+	File Info Categories	Файлын мэдээллийн ангилал
+	File Info Page	Файлын мэдээллийн хуудас
+	File Name Prefix	Файлын нэрийн угтвар
+	File Name Prefix:	Файлын нэрийн угтвар:
+	File Picker	Файл сонгогч
+	File Type:	Файлын төрөл:
+	Filmstrip	Зургийн тууз
+	Filmstrip Orientation	Зургийн туузны чиглэл
+	Filter Stars	Одоор шүүх
+	Find Edges Layer	Ирмэг илрүүлэх давхарга
+	Find Next	Дараагийнхыг хайх
+	Find What:	Хайх текст:
+	Find a match before changing it	Өөрчлөхийн өмнө тохирох текстийг олно уу
+	Find and Replace Text is not available right now	Одоогоор текст хайж орлуулах боломжгүй
+	Fit each line of text to the width of its box	Текстийн мөр бүрийг хүрээний өргөнд тааруулах
+	Fit scales the whole image inside the layer without changing its proportions.	Зургийн харьцааг өөрчлөхгүйгээр давхаргад бүтнээр нь багтаана.
+	Float	Тусдаа цонхонд харуулах
+	Frame tool	Хүрээний хэрэгсэл
+	Freeform Pen tool	Чөлөөт үзэг хэрэгсэл
+	Gaussian Blur Layer…	Гауссын аргаар бүдгэрүүлэх давхарга…
+	Gradient tool	Градиент хэрэгсэл
+	Grain…	Мөхлөг…
+	Grid Colors	Торны өнгөнүүд
+	Grid Size	Торны хэмжээ
+	Grid View	Торон харагдац
+	Gridline Every	Торны шугамын зай
+	Hand tool	Гар хэрэгсэл
+	Healing Brush tool	Засварлах багс
+	Height (pixels)	Өндөр (пиксел)
+	Hide Contextual Task Bar	Тухайн үйлдлийн хэрэгслийн мөрийг нуух
+	Hide Group	Бүлгийг нуух
+	Hide Mesh	Торыг нуух
+	Hide count group	Тооллогын бүлгийг нуух
+	High Dynamic Range	Өргөн динамик муж
+	High Pass Layer…	Өндөр давтамж нэвтрүүлэх давхарга…
+	Highlight Split	Гэгээтэй хэсгийн зааг
+	History Brush tool	Түүхийн багс
+	History Options	Түүхийн сонголтууд
+	Horizontal Type Mask tool	Хэвтээ текстийн маск үүсгэх хэрэгсэл
+	Horizontal Type tool	Хэвтээ текстийн хэрэгсэл
+	Hovering a tool in the toolbar shows a card with its name, its shortcut and what it does.	Хэрэгслийн самбар дээрх хэрэгсэлд заагчийг ойртуулахад нэр, гарын товчлол, зориулалтыг нь харуулна.
+	How many of the fonts you used last the font menu lists at its top.	Хамгийн сүүлд ашигласан фонтуудаас хэдийг нь цэсийн эхэнд харуулахыг заана.
+	How many undo steps each document keeps in the History panel. Applies at once.	Баримт бүрийн Түүх самбарт буцаах боломжтой хэдэн алхам хадгалахыг заана. Өөрчлөлт шууд хэрэгжинэ.
+	ISO:	ISO:
+	Image Processor settings contain an unescaped ampersand.	Зураг боловсруулагчийн тохиргоонд & тэмдэгтийг тусгай кодоор орлуулаагүй байна.
+	Image Processor settings must be UTF-8.	Зураг боловсруулагчийн тохиргоо UTF-8 кодчилолтой байх ёстой.
+	Image Statistics	Зургийн статистик
+	Image source	Зургийн эх үүсвэр
+	Image {n} of {m}	Нийт {m} зургаас {n} дугаар зураг
+	Insert Menu Item	Цэсийн зүйл оруулах
+	Insert Stop	Түр зогсолт оруулах
+	Interface Options…	Интерфэйсийн тохиргоо…
+	Intersect Mask With Selection	Маск, сонголтын огтлолцлыг авах
+	Invert selection	Сонголтыг урвуулах
+	Its saves are left out of the action being recorded. Record File › Save on each document instead.	Ингэж хадгалсныг үйлдлийн бичлэгт оруулахгүй. Баримт тус бүрд Файл › Хадгалах командыг бичнэ үү.
+	Japanese 78	Япон 78
+	Japanese Expert	Япон мэргэжлийн тэмдэгтүүд
+	Japanese Traditional	Япон уламжлалт тэмдэгтүүд
+	Justification Alternates	Тэгшлэхэд ашиглах хувилбарууд
+	Kana	Кана
+	Keyboard Shortcuts & Menus…	Гарын товчлол ба цэс…
+	Language: {name}	Хэл: {name}
+	Lasso tool	Лассо сонголтын хэрэгсэл
+	Layer Cleanup	Давхарга цэгцлэх
+	Layer Comps To Files was successful.	Давхаргын хувилбаруудыг файл болгон хадгаллаа.
+	Layer Mask Display Options	Давхаргын маск харуулах сонголтууд
+	Layer from Background was cancelled	Дэвсгэрээс давхарга үүсгэхийг цуцаллаа
+	Layer marquee	Давхаргын сонголтын хүрээ
+	Layer rollover	Заагч очиход давхаргыг тодруулах
+	Layer visibility	Давхаргын харагдах байдал
+	Layers to Files needs a document with multiple layers.	Давхаргуудыг тусдаа файл болгоход олон давхаргатай баримт шаардлагатай.
+	Limits	Хязгаарлалт
+	Line tool	Шулуун зураасны хэрэгсэл
+	Liquify belongs to a different document	Шингэн хувиргалт өөр баримтад хамаарч байна
+	Load Abstract Profile…	Хийсвэр профайл ачаалах…
+	Load Contact Sheet Settings	Тойм хуудасны тохиргоог ачаалах
+	Load DeviceLink Profile…	DeviceLink профайл ачаалах…
+	Load Layers	Давхарга ачаалах
+	Load Multiple DICOM Files…	Олон DICOM файл ачаалах…
+	Load Preset…	Бэлэн тохиргоо ачаалах…
+	Load Settings	Тохиргоо ачаалах
+	Load Tool Presets…	Хэрэгслийн бэлэн тохиргоо ачаалах…
+	Load a settings file from disk	Дискнээс тохиргооны файл ачаалах
+	Load as selection	Сонголт болгон ачаалах
+	Loaded tool presets from {file}	{file} файлаас хэрэгслийн бэлэн тохиргоог ачааллаа
+	Lock Group	Бүлгийг түгжих
+	Log Errors to File	Алдааг файлд бүртгэх
+	Magic Eraser tool	Шидэт баллуур
+	Magic Wand tool	Шидэт дохиур хэрэгсэл
+	Magnetic Lasso tool	Соронзон лассо хэрэгсэл
+	Manage Missing Fonts	Олдоогүй фонтуудыг зохицуулах
+	Mark for Deletion	Устгахаар тэмдэглэх
+	Marked for Deletion	Устгахаар тэмдэглэсэн
+	Mask…	Маск…
+	Match Font	Төстэй фонт хайх
+	Match Font is not available right now	Одоогоор төстэй фонт хайх боломжгүй
+	Match Font…	Төстэй фонт хайх…
+	Maximum Layer…	Хамгийн их утгын давхарга…
+	Median Layer…	Медиан шүүлтүүрийн давхарга…
+	Memory Usage Percent	Санах ойн ашиглалтын хувь
+	Merge Channels	Сувгуудыг нэгтгэх
+	Method:	Арга:
+	Midtone Split	Дунд өнгөний зааг
+	Minimum Layer…	Хамгийн бага утгын давхарга…
+	Mixer Brush tool	Өнгө холих багс
+	Modified	Өөрчилсөн
+	More image settings	Зургийн бусад тохиргоо
+	Mosaic Layer…	Мозайк давхарга…
+	Motion Blur Layer…	Хөдөлгөөний бүдгэрүүлэлтийн давхарга…
+	Move tool	Зөөх хэрэгсэл
+	Multi-Page Document	Олон хуудаст баримт
+	Needs Japanese text in a font that has this feature	Энэ боломжийг дэмждэг фонтоор бичсэн япон текст шаардлагатай
+	New Artboard	Шинэ ажлын самбар
+	New Artboard from Layers	Давхаргуудаас шинэ ажлын самбар үүсгэх
+	New Crop Preset	Тайралтын шинэ бэлэн тохиргоо
+	New Filter Layer	Шинэ шүүлтүүрийн давхарга
+	New Gradient Preset…	Градиентын шинэ бэлэн тохиргоо…
+	New Group from Layers	Давхаргуудаас шинэ бүлэг үүсгэх
+	New Pattern…	Шинэ хээ…
+	New Set	Шинэ багц
+	New Spot Channel	Тусгай өнгөний шинэ суваг
+	New Tool Preset…	Хэрэгслийн шинэ бэлэн тохиргоо…
+	New Workflow Preset	Ажлын явцын шинэ бэлэн тохиргоо
+	New Workflow Preset…	Ажлын явцын шинэ бэлэн тохиргоо…
+	New adjustment layer	Шинэ тохируулгын давхарга
+	No Label	Шошгогүй
+	No Tool Presets Defined for Current Tool.	Одоогийн хэрэгсэлд бэлэн тохиргоо алга.
+	No document is open.	Нээлттэй баримт алга.
+	No photos match the filter	Шүүлтүүрийн нөхцөлд тохирох зураг алга
+	No type styles were loaded: the document already has styles with these names	Баримтад ижил нэртэй хэв маяг байгаа тул текстийн хэв маяг ачаалсангүй
+	No type styles were loaded: the document has no type layer	Баримтад текстийн давхарга байхгүй тул текстийн хэв маяг ачаалсангүй
+	No type styles were loaded: there are no saved default type styles	Текстийн анхдагч хэв маяг хадгалаагүй тул ачаалсангүй
+	Not in RAW Develop yet	RAW боловсруулалтад хараахан нэмээгүй
+	Notifications…	Мэдэгдэл…
+	Object Selection tool	Объект сонгох хэрэгсэл
+	On layers	Давхаргууд дээр
+	Open AI Integrations	Хиймэл оюуны холболтыг нээх
+	Open Copy	Хуулбарыг нээх
+	Open Other Groups	Бусад бүлгийг нээх
+	Open This Group	Энэ бүлгийг нээх
+	Open a document or choose a source folder.	Баримт нээх эсвэл эх хавтсаа сонгоно уу.
+	Open an Unsaved History Copy	Түүхээс хадгалаагүй хуулбар нээх
+	Open the history copy in the editor.	Түүхийн хуулбарыг засварлагчид нээх.
+	Opened Files	Нээсэн файлууд
+	Optics	Оптик
+	Oranges	Улбар шар
+	Other...	Бусад...
+	Outline Fill tool	Хүрээ дүүргэх хэрэгсэл
+	PNG	PNG
+	Paint Bucket tool	Будгийн хувин
+	Paste Edit Settings	Засварын тохиргоог буулгах
+	Paste Shape Attributes	Дүрсний шинж чанарыг буулгах
+	Paste without Formatting	Форматгүй буулгах
+	Pastel	Пастель
+	Patch tool	Нөхөөс хэрэгсэл
+	Path Selection tool	Зам сонгох хэрэгсэл
+	Pattern Preview Tile Bounds	Хээний давталтын нэгжийн хил
+	Pattern Stamp tool	Хээний тамга
+	Pattern preview	Хээг урьдчилан харах
+	Pen tool	Үзэг хэрэгсэл
+	Pencil tool	Харандаа хэрэгсэл
+	Perspective Crop tool	Алслалтыг засаж тайрах хэрэгсэл
+	PhotoCraft could not save your unsaved work for recovery after a graphics error; save it yourself.	Графикийн алдаа гарсны дараа ажлыг тань сэргээх хуулбар үүсгэж чадсангүй. Хадгалаагүй өөрчлөлтөө өөрөө хадгална уу.
+	Pixel Dimensions	Пикселээр илэрхийлсэн хэмжээ
+	Placing is not available for Indexed Color documents.	Индекст өнгөний горимтой баримтад объект байрлуулах боломжгүй.
+	Polygon tool	Олон өнцөгтийн хэрэгсэл
+	Polygonal Lasso tool	Олон өнцөгт лассо хэрэгсэл
+	Preferences weren't saved: {error}	Тохиргоог хадгалж чадсангүй. {error}
+	Pressure Curve	Даралтын муруй
+	Preview {n} ms	Урьдчилан харах хугацаа {n} мс
+	Preview {n} ms, {backend}	Урьдчилан харах хугацаа {n} мс, {backend}
+	Print Resolution	Хэвлэх нягтрал
+	Print Size Presets	Хэвлэх хэмжээний бэлэн тохиргоо
+	Printer Profile	Хэвлэгчийн профайл
+	Printer Properties needs an open PhotoCraft window.	Хэвлэгчийн шинж чанарыг харахын тулд PhotoCraft-ийн цонхыг нээнэ үү.
+	Process Version	Боловсруулалтын хувилбар
+	Proportional Metrics	Тэмдэгтийн өргөнд тохирсон зай
+	Protect	Хамгаалах
+	Pupil Size:	Хүүхэн харааны хэмжээ:
+	Purples	Нил ягаан
+	Quick Mask requires channels, and Bitmap documents have none.	Шуурхай маск ашиглахад суваг шаардлагатай. Бит зурагт суваг байдаггүй.
+	Quick Selection tool	Шуурхай сонголтын хэрэгсэл
+	RAW Defaults is set to ignore sidecars. Choose Open to apply your edits.	RAW файлын анхдагч тохиргоонд дагалдах файлыг үл хэрэгсэхээр заасан байна. Засвараа хэрэгжүүлэхийн тулд «Нээх»-ийг сонгоно уу.
+	Rating	Үнэлгээ
+	Raw files	RAW файлууд
+	Rectangle tool	Тэгш өнцөгтийн хэрэгсэл
+	Rectangular Marquee tool	Тэгш өнцөгт сонголтын хэрэгсэл
+	Red Eye tool	Улаан нүд засах хэрэгсэл
+	Rejected	Татгалзсан
+	Remove Ghosts	Давхар дүрсийг арилгах
+	Remove Tool Presets After Conversion	Хөрвүүлсний дараа хэрэгслийн бэлэн тохиргоог арилгах
+	Remove Variable	Хувьсагчийг устгах
+	Remove background	Арын дэвсгэрийг арилгах
+	Remove existing scale markers?	Одоогийн масштабын тэмдэглэгээг арилгах уу?
+	Remove tool	Арилгах хэрэгсэл
+	Replace all missing fonts with the default font	Олдоогүй бүх фонтыг анхдагч фонтоор орлуулах
+	Replace current pixel aspect ratios with the default values?	Одоогийн пикселийн харьцаануудыг анхдагч утгаар солих уу?
+	Replace sets them in the default font so you can edit now. Manage handles the missing fonts of the whole document.	«Орлуулах»-ыг сонговол анхдагч фонтоор сольж, шууд засах боломжтой болно. «Зохицуулах»-ыг сонговол баримтын хэмжээнд олдоогүй фонтуудыг тохируулна.
+	Replace the current tool presets with the default tool presets?	Хэрэгслийн одоогийн бэлэн тохиргоог анхдагч тохиргоогоор солих уу?
+	Reset All Warning Dialogs	Бүх анхааруулгыг дахин харуулдаг болгох
+	Reset Depth	Гүнийг анхны төлөвт оруулах
+	Reset Pixel Aspect Ratios…	Пикселийн харьцааг анхны төлөвт оруулах…
+	Reset Preferences On Quit	Программаас гарахдаа тохиргоог анхны төлөвт оруулах
+	Reset Tool Presets…	Хэрэгслийн бэлэн тохиргоог анхны төлөвт оруулах…
+	Reset all strokes	Бүх зураасыг анхны төлөвт оруулах
+	Reset layer mask	Давхаргын маскыг анхны төлөвт оруулах
+	Reset preferences when you next quit PhotoCraft?	Дараагийн удаа PhotoCraft-аас гарахад тохиргоог анхны төлөвт оруулах уу?
+	Reset to Open	Нээх үеийн төлөвт буцаах
+	Reset {}	{} тохиргоог анхны төлөвт оруулах
+	Reset…	Анхны төлөвт оруулах…
+	Restore default settings?	Анхны тохиргоог сэргээх үү?
+	Restore the defaults for every tool?	Бүх хэрэгслийн анхны тохиргоог сэргээх үү?
+	Results for similar fonts:	Төстэй фонтууд:
+	Return this adjustment to its default settings.	Энэ тохируулгыг анхны төлөвт буцаах.
+	Reverse Order	Урвуу дараалал
+	Review	Хянах
+	Roman Italics	Налуу латин үсэг
+	Rotate View tool	Харагдац эргүүлэх хэрэгсэл
+	Round Corners…	Булан бөөрөнхийлөх…
+	Ruler tool	Хэмжих шугам
+	Sample	Дээж
+	Save All	Бүгдийг хадгалах
+	Save All is already saving the open documents	Нээлттэй баримтуудыг аль хэдийн хадгалж байна
+	Save All is not recorded	«Бүгдийг хадгалах» командыг бичихгүй
+	Save Contact Sheet Settings	Тойм хуудасны тохиргоог хадгалах
+	Save Dialog File Format Options	Хадгалах цонхны файлын форматын сонголт
+	Save Droplet In	Дроплет хадгалах байршил
+	Save Images failed: {error}	Зургийг хадгалж чадсангүй. {error}
+	Save Images stopped. Images saved: {written} of {count}	Зураг хадгалахыг зогсоолоо. Нийт {count} зургаас {written} зургийг хадгалсан
+	Save Images stopped; the images saved before are kept	Зураг хадгалахыг зогсоолоо. Өмнө хадгалсан зургууд хэвээр үлдэнэ
+	Save Tool Presets…	Хэрэгслийн бэлэн тохиргоог хадгалах…
+	Save a Copy will stop adding "copy" to the suggested file name. If the copy has the same file name and folder as another document, saving it can accidentally overwrite that document and cause loss of work.	Хуулбар хадгалахад санал болгох файлын нэрд «хуулбар» гэж нэмэхээ болино. Хэрэв ижил хавтаст ижил нэртэй өөр баримт байвал хуулбар түүнийг дарж бичих тул хийсэн ажлаа алдаж болзошгүй.
+	Save all changes to the current set of menus	Одоогийн цэсийн багцад хийсэн бүх өөрчлөлтийг хадгалах
+	Save and Close	Хадгалаад хаах
+	Save droplet in (*.pcdroplet)	Дроплет хадгалах байршил (*.pcdroplet)
+	Save the current dialog settings to disk	Энэ цонхны тохиргоог дискэнд хадгалах
+	Save the current tool presets before they are replaced?	Одоогийн хэрэгслийн бэлэн тохиргоог солихын өмнө хадгалах уу?
+	Save this document to apply your changes to the smart object in "{name}".	«{name}» доторх ухаалаг объектод өөрчлөлтөө хэрэгжүүлэхийн тулд энэ баримтыг хадгална уу.
+	Saved RGB profile unavailable	Хадгалсан RGB профайл олдсонгүй
+	Saved Tool Preset Set	Хэрэгслийн бэлэн тохиргооны багцыг хадгаллаа
+	Saved the Smart Object contents	Ухаалаг объектын агуулгыг хадгаллаа
+	Saved tool presets to {file}	Хэрэгслийн бэлэн тохиргоог {file} файлд хадгаллаа
+	Saved with notes	Тэмдэглэлтэй хадгаллаа
+	Saving	Хадгалж байна
+	Saving Image Processor settings is unavailable.	Зураг боловсруулагчийн тохиргоог хадгалах боломжгүй.
+	Saving {count} images	{count} зураг хадгалж байна
+	Scale (%)	Масштаб (%)
+	Scale Layer Effects	Давхаргын эффектийн хэмжээг өөрчлөх
+	Screen Resolution	Дэлгэцийн нягтрал
+	Search for similar fonts first	Эхлээд төстэй фонт хайна уу
+	Searching fonts...	Фонт хайж байна...
+	Second	Хоёр дахь
+	Select a data set to apply.	Хэрэгжүүлэх өгөгдлийн багцыг сонгоно уу.
+	Select a tool preset shown in the list first.	Эхлээд жагсаалтаас хэрэгслийн бэлэн тохиргоог сонгоно уу.
+	Select characters within one line	Нэг мөр дотроос тэмдэгт сонгох
+	Select folder	Хавтас сонгох
+	Select the Mixer Brush to change its settings.	Тохиргоог нь өөрчлөхийн тулд өнгө холих багсыг сонгоно уу.
+	Select the font style	Фонтын хэв маягийг сонгох
+	Selected Adjustments	Сонгосон тохируулгууд
+	Selected Layer	Сонгосон давхарга
+	Selected Layer Comps Only	Зөвхөн сонгосон давхаргын хувилбарууд
+	Selection Brush tool	Сонголтын багс
+	Set	Багц
+	Set Label	Шошго оноох
+	Set Rating	Үнэлгээ өгөх
+	Set the resolution for new document presets destined for print	Хэвлэх зориулалттай шинэ баримтын бэлэн тохиргооны нягтралыг заах
+	Set the resolution for new document presets destined for the screen	Дэлгэцэд зориулсан шинэ баримтын бэлэн тохиргооны нягтралыг заах
+	Set your notification preferences.	Мэдэгдэл авах тохиргоогоо өөрчилнө үү.
+	Settings groups	Тохиргооны бүлгүүд
+	Shadow Split	Сүүдрийн зааг
+	Shadows Tint	Сүүдрийн өнгөний хазайлт
+	Share	Хуваалцах
+	Sharpen Edges Layer	Ирмэг тодруулах давхарга
+	Sharpen For	Хурцлах
+	Sharpen Layer	Тодруулах давхарга
+	Sharpen More Layer	Илүү тодруулах давхарга
+	Sharpen tool	Тодруулах хэрэгсэл
+	Show All Tool Presets	Хэрэгслийн бүх бэлэн тохиргоог харуулах
+	Show Brush Leash While Smoothing	Зураасыг жигдрүүлэх үед багсны хөтлөх шугамыг харуулах
+	Show Contextual Task Bar	Тухайн үйлдлийн хэрэгслийн мөрийг харуулах
+	Show Crosshair in Brush Tip	Багсны үзүүрт чагтан заагч харуулах
+	Show Current Tool Presets	Одоогийн хэрэгслийн бэлэн тохиргоог харуулах
+	Show Group	Бүлгийг харуулах
+	Show Inactive Artboard Guides	Идэвхгүй ажлын самбарын чиглүүлэх шугамыг харуулах
+	Show Only Crosshair While Painting	Будах үед зөвхөн чагтан заагч харуулах
+	Show all objects	Бүх объектыг харуулах
+	Show all objects (hold N to toggle preview mode)	Бүх объектыг харуулах (урьдчилан харах горимыг солихын тулд N товчийг удаан дарна уу)
+	Show count group	Тооллогын бүлгийг харуулах
+	Show guides	Чиглүүлэх шугамуудыг харуулах
+	Show or hide the painted mask areas	Маскын будсан хэсгийг харуулах эсвэл нуух
+	Show or hide this adjustment layer.	Энэ тохируулгын давхаргыг харуулах эсвэл нуух.
+	Show overlay	Давхар тэмдэглэгээг харуулах
+	Show previously dismissed warning dialogs again?	Өмнө нь хаасан анхааруулгын цонхнуудыг дахин харуулах уу?
+	Single Column Marquee tool	Нэг багана сонгох хэрэгсэл
+	Single Row Marquee tool	Нэг мөр сонгох хэрэгсэл
+	Slice Select tool	Зүсмэл сонгох хэрэгсэл
+	Slice tool	Зүсмэл үүсгэх хэрэгсэл
+	Smart Sharpen Layer…	Ухаалаг тодруулгын давхарга…
+	Smudge tool	Нялгах хэрэгсэл
+	Solarize Layer	Наржуулах давхарга
+	Some documents were not saved	Зарим баримтыг хадгалж чадсангүй
+	Some fonts in this document are missing. Replace each one with the default font or with a font this document already uses, or replace all of them with the default font. Changes apply to the whole document.	Баримтад ашигласан зарим фонт олдсонгүй. Тус бүрийг анхдагч фонтоор эсвэл баримтад ашигласан өөр фонтоор сольж болно. Мөн бүгдийг анхдагч фонтоор солих боломжтой. Өөрчлөлт баримтыг бүхэлд нь хамарна.
+	Sort By	Эрэмбэлэх шалгуур
+	Sponge tool	Хөвөн хэрэгсэл
+	Spot Healing Brush tool	Толбо засах багс
+	Star Rating	Одны үнэлгээ
+	Star Ratio	Одны радиусын харьцаа
+	Star tool	Од зурах хэрэгсэл
+	Stop color	Тулгуур цэгийн өнгө
+	Stop for Errors	Алдаа гарвал зогсоох
+	Stroke width	Хүрээний өргөн
+	Structure	Бүтэц
+	Subset	Дэд багц
+	Subtract Mask From Selection	Сонголтоос маск хасах
+	Surface Blur Layer…	Гадаргуу бүдгэрүүлэх давхарга…
+	Synchronize	Ижилсүүлэх
+	Text Engine	Текстийн хөдөлгүүр
+	The active document changed. Return to the original document or reopen the dialog.	Идэвхтэй баримт өөрчлөгдлөө. Өмнөх баримт руу буцах эсвэл цонхыг дахин нээнэ үү.
+	The destination document is no longer open. Choose another one.	Хүлээн авах баримтыг хаасан байна. Өөр баримт сонгоно уу.
+	The document changed. Choose Convert to Point Text again.	Баримт өөрчлөгдлөө. «Цэгэн текст болгох»-ыг дахин сонгоно уу.
+	The document changed. Choose the image mode again.	Баримт өөрчлөгдлөө. Зургийн горимыг дахин сонгоно уу.
+	The document changed. Drag the mask again to replace it.	Баримт өөрчлөгдлөө. Маскыг солихын тулд дахин чирнэ үү.
+	The document changed. Open New Layer again.	Баримт өөрчлөгдлөө. «Шинэ давхарга» цонхыг дахин нээнэ үү.
+	The document changed. Open Rename Layers again.	Баримт өөрчлөгдлөө. Давхаргын нэр солих цонхыг дахин нээнэ үү.
+	The document changed. Place the scale marker again.	Баримт өөрчлөгдлөө. Масштабын тэмдэглэгээг дахин байрлуулна уу.
+	The document changed. Please convert the smart object again.	Баримт өөрчлөгдлөө. Ухаалаг объектыг дахин хөрвүүлнэ үү.
+	The document name must be text.	Баримтын нэр текст байх ёстой.
+	The document or filter layer changed. Reopen its dialog.	Баримт эсвэл шүүлтүүрийн давхарга өөрчлөгдлөө. Тохиргооны цонхыг дахин нээнэ үү.
+	To Do	Хийх ажил
+	Toggle Guides	Чиглүүлэх шугамыг харуулах эсвэл нуух
+	Triangle tool	Гурвалжны хэрэгсэл
+	Unsharp Mask Layer…	Хурцлах масктай давхарга…
+	Use previous layer to create clipping mask	Өмнөх давхаргаар тайрах маск үүсгэх
+	Vertical Type Mask tool	Босоо текстийн маск үүсгэх хэрэгсэл
+	Vertical Type tool	Босоо текстийн хэрэгсэл
+	Vignette	Захыг бараантуулах
+	WebP	WebP
+	What should double-clicking a layer mask do?	Давхаргын маск дээр хоёр товшиход ямар үйлдэл хийх вэ?
+	Width (pixels)	Өргөн (пиксел)
+	Width Unit	Өргөний нэгж
+	Word spacing	Үг хоорондын зай
+	You must choose a source folder.	Эх хавтсаа сонгоно уу.
+	You must save to at least one file type.	Хадгалах файлын төрлөөс дор хаяж нэгийг сонгоно уу.
+	You must specify a name for the shape.	Дүрсийн нэрийг оруулна уу.
+	Zoom tool	Томруулах хэрэгсэл
+	Zooms the view in or out where you click.	Дарсан хэсгийг томруулж эсвэл жижигрүүлнэ.
+	[Select Image Folder]	[Зургийн хавтас сонгох]
+	a Type Path takes no pasted components	Текстийн замд хуулсан хэсгийг буулгах боломжгүй
+	a menu set named {name} already exists	{name} нэртэй цэсийн багц байна
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	Ухаалаг объектын агуулгыг засахаар нээсэн байна. Хөрвүүлэхийн өмнө агуулгын баримтыг хаана уу. Засвараа үлдээх бол эхлээд хадгална уу
+	art history brush	түүхийн уран багс
+	black	хар
+	clone stamp tool	хувилах тамга
+	couldn't read the file	файлыг уншиж чадсангүй
+	eraser	баллуур
+	f-Stop:	Өрцийн тоо:
+	healing brush	засварлах багс
+	in	инч
+	it was not opened from a file	файлаас нээгээгүй
+	magic eraser	шидэт баллуур
+	milliseconds	миллисекунд
+	mm	мм
+	no destination document	хүлээн авах баримт алга
+	no document open	Нээлттэй баримт алга
+	no path components are selected	замын аль ч хэсгийг сонгоогүй байна
+	not a Contact Sheet II settings file	тойм хуудасны тохиргооны файл биш байна
+	paint bucket	будгийн хувин
+	pattern stamp	хээний тамга
+	pen tool	үзэг хэрэгсэл
+	pencil	харандаа
+	pixels/cm	пиксел/см
+	pixels/inch	Пиксел/инч
+	position and transparency are locked; its pixels can still be painted. Unlocking makes it a normal layer.	байрлал болон тунгалаг байдлыг түгжсэн ч пиксел дээр будаж болно. Түгжээг тайлбал энгийн давхарга болно.
+	position and transparency are locked; the image is in the channels, so target a channel to edit it. Unlocking makes it a normal layer.	байрлал болон тунгалаг байдлыг түгжсэн. Зураг сувгуудад байгаа тул засах сувгаа сонгоно уу. Түгжээг тайлбал энгийн давхарга болно.
+	position, transparency and pixels are locked. Unlocking makes it a normal layer.	байрлал, тунгалаг байдал болон пикселийг түгжсэн. Түгжээг тайлбал энгийн давхарга болно.
+	pt	пт
+	red eye removal tool	улаан нүд засах хэрэгсэл
+	spot healing brush	толбо засах багс
+	the active layer's path is locked or hidden	идэвхтэй давхаргын зам түгжээтэй эсвэл нуугдсан байна
+	the document has only the Background layer	баримтад зөвхөн дэвсгэр давхарга байна
+	the layer is locked	давхарга түгжээтэй байна
+	the layer is locked, so Content-Aware Fill cannot fill it	давхарга түгжээтэй тул агуулгад тохируулан дүүргэх боломжгүй
+	the layer's group is locked, so Content-Aware Fill cannot add a layer to it	давхаргын бүлэг түгжээтэй тул агуулгад тохируулан дүүргэх үед бүлэгт давхарга нэмэх боломжгүй
+	this system has no trash	энэ системд хогийн сав байхгүй
+	too large	хэт том
+	white	цагаан
+	width	өргөн
+	{char} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{char} товчлол тохирохгүй байна. Хэрэгслийн товчлолд зөвхөн A–Z үсэг ашиглана уу.
+	{count} stored slices past the first {max} were ignored	Хадгалсан зүсмэлүүдээс эхний {max} зүсмэлийн дараах {count} зүсмэлийг алгаслаа
+	{error} and {n} more	{error} болон өөр {n} алдаа
+	{file} is not a gradient library (.grd)	{file} нь градиентын сан (.grd) биш байна
+	{file} is not a tool preset file.	{file} нь хэрэгслийн бэлэн тохиргооны файл биш байна.
+	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.	{key} товчлол тохирохгүй байна. Цэсийн командын товчлолд Ctrl, функцийн товчлуур эсвэл хоёуланг нь оруулна уу.
+	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{key} товчлол тохирохгүй байна. Хэрэгслийн товчлолд зөвхөн A–Z үсэг ашиглана уу.
+	{k} of {count} selected	Нийт {count} зургаас {k} зургийг сонгосон
+	{log} ({path}): {error}	{log} ({path}): {error}
+	{name} ({k}/{count} Selected)	{name} ({k}/{count} сонгосон)
+	{name} ({n} of {count})	{name} ({n}/{count})
+	{name} ({w} by {h} pixels)	{name} ({w} × {h} пиксел)
+	{name} ({w} by {h} pixels, {mode} mode)	{name} ({w} × {h} пиксел, {mode} горим)
+	{name} Folder	{name} хавтас
+	{name} could not be read as an ICC profile: {error}	{name} файлыг ICC профайл болгон уншиж чадсангүй. {error}
+	{name} is not a device link profile.	{name} нь төхөөрөмж холбох профайл биш байна.
+	{name} is not an abstract profile.	{name} нь хийсвэр профайл биш байна.
+	{name} moved to {group}, position {position}.	{name} одоо {group} бүлгийн {position} дугаар байрт байна.
+	{name} moved to {list}, position {position}.	{name} одоо {list} жагсаалтын {position} дугаар байрт байна.
+	{name}: {error}	{name}: {error}
+	{n} px	{n} пиксел
+	{position}. {name}	{position}. {name}
+	{position}. {name} (Current)	{position}. {name} (Одоогийн)
+	{preset}, {tool}	{preset}, {tool}
+	{primary} Primary Hue	{primary} үндсэн өнгөний туяа
+	{primary} Primary Saturation	{primary} үндсэн өнгөний ханалт
+	°	°
+	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?	Орлуулах файл олдоогүй тул «{name}»-ийг экспортолсонгүй. Үлдсэн өгөгдлийн багцыг экспортлох уу?
+@id	rawDevelop.filterType	Төрөл
+@id	rawDevelop.scope	Өнгө, гэрлийн хэмжүүр
+@id	rawDevelop.sectionLight	Гэрэл
+@plural	Exported {n} brush to {file}|Exported {n} brushes to {file}	{file} файлд {n} багс экспортолсон|{file} файлд {n} багс экспортолсон
+@plural	Exported {n} gradient to {file}|Exported {n} gradients to {file}	{file} файлд {n} градиент экспортолсон|{file} файлд {n} градиент экспортолсон
+@plural	{n} type style loaded|{n} type styles loaded	Текстийн {n} хэв маяг ачаалсан|Текстийн {n} хэв маяг ачаалсан
+@plural	{n} was kept as the document has it|{n} were kept as the document has them	{n} зүйлийг баримтад байгаагаар нь үлдээсэн|{n} зүйлийг баримтад байгаагаар нь үлдээсэн
+@plural	{size} byte on disk|{size} bytes on disk	Диск дээр {size} байт|Диск дээр {size} байт
