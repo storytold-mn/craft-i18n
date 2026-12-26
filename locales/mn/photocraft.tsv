@@ -6697,3 +6697,266 @@ cameraRaw	Canceled {label}	{label} цуцлагдсан
 	Yellow Filter	Шар шүүлтүүр
 	You can change this choice in Tools preferences.	Энэ сонголтыг хэрэгслийн тохиргооноос өөрчилж болно.
 	You must choose a destination folder.	Хадгалах хавтсаа сонгоно уу.
+	150 frames @ 30 fps	150 кадр, секундэд 30 кадр
+	32-Bit Preview Options	32 битийн урьдчилан харах сонголтууд
+	8 bits per channel	Суваг тус бүрд 8 бит
+	A Calculations source or the target changed. Return to the original document or reopen the dialog.	«Тооцоолол» цонхонд сонгосон эх үүсвэр эсвэл зорилтот хэсэг өөрчлөгджээ. Анхны баримт руугаа буцна уу эсвэл цонхыг дахин нээнэ үү.
+	A PDF can't hold this document's color mode. Convert the document with Image > Mode and save again.	PDF формат энэ баримтын өнгөний горимыг дэмждэггүй. Зураг > Горим цэсээр өнгөний горимыг өөрчлөөд дахин хадгална уу.
+	A plain PDF for viewing and for printers that don't ask for PDF/X. The image keeps its color and its embedded profile.	Дэлгэцээр үзэх болон PDF/X шаарддаггүй хэвлэх төхөөрөмжид зориулсан энгийн PDF. Зургийн өнгө болон суулгасан профайл хэвээр үлдэнэ.
+	A plain PDF keeps the document's color. Choose a PDF/X standard to set the printer's output condition and the bleed.	Энгийн PDF-д баримтын өнгө хэвээр үлдэнэ. Хэвлэх нөхцөл болон тайралтын илүү зайг тохируулахын тулд PDF/X стандарт сонгоно уу.
+	A {bleed} mm bleed leaves no trim on this {width} × {height} mm page.	{width} × {height} мм хуудасны тал бүрд {bleed} мм илүү зай үлдээвэл тайрахад хуудас бүхэлдээ хасагдана.
+	Active?	Идэвхтэй юу?
+	Add a new adjustment	Шинэ тохируулга нэмэх
+	Add new adjustment	Шинэ тохируулга нэмэх
+	Advanced Graphics Processor Settings	График процессорын нарийвчилсан тохиргоо
+	Advanced Settings…	Нарийвчилсан тохиргоо…
+	Answer the open question first, then load the styles again.	Эхлээд дэлгэц дээрх асуултад хариулаад дараа нь хэв маягуудыг дахин ачаална уу.
+	Apply effect at canvas bounds	Эффектийг зотонгийн захад хэрэглэх
+	Apply or reset the Remove strokes first	Эхлээд «Арилгах» хэрэгслийн зурааснуудыг хэрэгжүүлэх эсвэл цуцлах хэрэгтэй
+	Artboard Size	Ажлын самбарын хэмжээ
+	As in the document	Баримтынхтай ижил
+	Auto-Select Parameter	Параметрийг автоматаар сонгох
+	Automatically Save Recovery Information Every	Сэргээх мэдээллийг автоматаар хадгалах давтамж
+	Autosave is available.	Автоматаар хадгалах боломжтой.
+	Autosave is off while background saving is off.	Цаана хадгалах тохиргоог унтраасан үед автоматаар хадгалахгүй.
+	Available RAM: {ram} MB	Ашиглах боломжтой шуурхай санах ой: {ram} МБ
+	BMP Options:	BMP сонголтууд:
+	Bicubic Auto	Автомат бикуб
+	Black clip	Хар өнгөний таслах босго
+	Blend mode: {mode}	Холих горим: {mode}
+	Bullets and Numbering	Жагсаалтын тэмдэг ба дугаарлалт
+	Calculating file size…	Файлын хэмжээг тооцоолж байна…
+	Cannot erase to history because the source history state has no matching channel.	Үйлдлийн түүхээс сонгосон төлөвт тохирох суваг байхгүй тул тэр төлөвт сэргээж арилгах боломжгүй.
+	Cannot erase to history because the source history state has no matching mask.	Үйлдлийн түүхээс сонгосон төлөвт тохирох маск байхгүй тул тэр төлөвт сэргээж арилгах боломжгүй.
+	Canvas Height	Зотонгийн өндөр
+	Canvas Width	Зотонгийн өргөн
+	Changes made since it was last saved will be lost.	Сүүлд хадгалснаас хойш хийсэн өөрчлөлтүүд алдагдана.
+	Choose the script file that runs when the event happens. Browse… opens a file picker for script files.	Үйл явдал тохиолдоход ажиллах скрипт файлыг сонгоно уу. «Сонгох…» дээр дарвал скрипт файл сонгох цонх нээгдэнэ.
+	Click to select neighboring pixels of a similar color, or drag a selection outline to move it; Shift, Alt and Ctrl add options.	Ойролцоо өнгөтэй залгаа пикселүүдийг сонгохын тулд товшино уу. Сонголтыг зөөхийн тулд хүрээг нь чирнэ үү. Shift, Alt, Ctrl товчоор нэмэлт үйлдэл хийж болно.
+	Click to select neighboring pixels of a similar color, or drag a selection outline to move it; Shift, Option and Command add options.	Ойролцоо өнгөтэй залгаа пикселүүдийг сонгохын тулд товшино уу. Сонголтыг зөөхийн тулд хүрээг нь чирнэ үү. Shift, Option, Command товчоор нэмэлт үйлдэл хийж болно.
+	Close Advanced Graphics Processor Settings first.	Эхлээд график процессорын нарийвчилсан тохиргооны цонхыг хаана уу.
+	Close Search	Хайлтыг хаах
+	Close the save dialog first.	Эхлээд хадгалах цонхыг хаана уу.
+	Color Conversion	Өнгө хөрвүүлэх
+	Combine Slices	Зүсмэлүүдийг нэгтгэх
+	Component modes	Өнгөний бүрэлдэхүүнээр холих горимууд
+	Constrain Path Dragging	Замыг чирэх хөдөлгөөнийг хязгаарлах
+	Contents	Агуулга
+	Contours	Контурууд
+	Contrast modes	Ялгарлын горимууд
+	Convert Warp Anchor Point	Муруйлтын зангилааг хөрвүүлэх
+	Convert to destination	Зорилтот профайл руу хөрвүүлэх
+	Could not complete the Box Blur command because the selected area is empty.	Сонгосон хэсэг хоосон тул «Дөрвөлжин цөмөөр бүдгэрүүлэх» тушаалыг гүйцэтгэж чадсангүй.
+	Could not complete your request because the target layer is hidden.	Зорилтот давхаргыг нуусан тул хүсэлтийг гүйцэтгэж чадсангүй.
+	Could not flip because linked layers are locked.	Холбоотой давхаргууд түгжээтэй тул тольдож чадсангүй.
+	Could not flip because the layer is locked.	Давхарга түгжээтэй тул тольдож чадсангүй.
+	Could not rotate because linked layers are locked.	Холбоотой давхаргууд түгжээтэй тул эргүүлж чадсангүй.
+	Could not rotate because the layer is locked.	Давхарга түгжээтэй тул эргүүлж чадсангүй.
+	Could not use the Direct Selection tool because the layer is locked.	Давхарга түгжээтэй тул «Зангилаа сонгох» хэрэгслийг ашиглаж чадсангүй.
+	Create New Fields By	Шинэ хагас кадр үүсгэх арга
+	Cutting a path segment is not supported yet. Select its anchor points instead.	Замын хэсгийг хайчлах боломж одоогоор байхгүй. Тухайн хэсгийн зангилаануудыг сонгоно уу.
+	DVCPRO HD 1080 (1.5)	DVCPRO HD 1080 (1.5)
+	Darken modes	Бараан болгох горимууд
+	Delete Preset...	Бэлэн тохиргоог устгах...
+	Delete Slice	Зүсмэлийг устгах
+	Delete selected character styles?	Сонгосон тэмдэгтийн хэв маягуудыг устгах уу?
+	Delete the character style "{name}"?	Тэмдэгтийн «{name}» хэв маягийг устгах уу?
+	Detected Graphics Processor:	Илрүүлсэн график процессор:
+	Divide Slice…	Зүсмэлийг хуваах…
+	Document Type	Баримтын төрөл
+	Document: {profile}	Баримт: {profile}
+	Drag a box, or click its four corners, to set the area to crop.	Тайрах хэсгийг заахын тулд чирж тэгш өнцөгт зурна уу эсвэл дөрвөн буланг нь товшино уу.
+	Drag to move the crop area. Enter applies the crop; Escape cancels it.	Тайрах хэсгийг чирж зөөнө үү. Enter дарвал тайрна, Escape дарвал цуцална.
+	Drag to move the crop area. Return applies the crop; Escape cancels it.	Тайрах хэсгийг чирж зөөнө үү. Return дарвал тайрна, Escape дарвал цуцална.
+	Drag to rotate the crop area. Enter applies the crop; Escape cancels it.	Тайрах хэсгийг чирж эргүүлнэ үү. Enter дарвал тайрна, Escape дарвал цуцална.
+	Drag to rotate the crop area. Return applies the crop; Escape cancels it.	Тайрах хэсгийг чирж эргүүлнэ үү. Return дарвал тайрна, Escape дарвал цуцална.
+	Drag to skew the crop area. Enter applies the crop; Escape cancels it.	Тайрах хэсгийг чирж хазайлгана уу. Enter дарвал тайрна, Escape дарвал цуцална.
+	Drag to skew the crop area. Return applies the crop; Escape cancels it.	Тайрах хэсгийг чирж хазайлгана уу. Return дарвал тайрна, Escape дарвал цуцална.
+	Draws the canvas on the graphics card when one works here, and on the processor otherwise. Applies at next launch; turning it off also moves RAW Develop to the processor at once.	График карт ашиглах боломжтой бол зотонг түүгээр, бусад тохиолдолд процессороор дүрсэлнэ. Тохиргоо дараагийн удаа эхлүүлэхэд хэрэгжинэ. Унтраавал RAW боловсруулалт мөн шууд процессорт шилжинэ.
+	Drive	Диск
+	Edit Description	Тайлбарыг засварлах
+	Edit Log Items	Засварын бүртгэлийн дэлгэрэнгүй байдал
+	Edit Slice Options…	Зүсмэлийн сонголтуудыг засварлах…
+	Edit...	Засварлах...
+	Enter both a width and a height.	Өргөн, өндрийг хоёуланг нь оруулна уу.
+	Enter the path of the script file that runs when the event happens.	Үйл явдал тохиолдоход ажиллах скрипт файлын замыг оруулна уу.
+	Essentials (Default)	Үндсэн (өгөгдмөл)
+	Even Lines	Тэгш дугаартай мөрүүд
+	Export preview	Экспортыг урьдчилан харах
+	Feather Selection	Сонголтын захыг зөөлрүүлэх
+	Fill selection	Сонгосон хэсгийг дүүргэх
+	Fill: {fill}%	Дүүргэлт: {fill}%
+	Filter Mask	Шүүлтүүрийн маск
+	Find tools, help, and more	Хэрэгсэл, тусламж болон бусад зүйл хайх
+	Fit to screen	Дэлгэцэнд багтаах
+	Flattening the image discards its hidden layers. Flatten it anyway?	Зургийг нэг давхарга болговол нуусан давхаргууд устах болно. Үргэлжлүүлэх үү?
+	For print: all color is CMYK or gray, converted to the printer's output condition. Needs an ICC version 2 profile.	Хэвлэхэд зориулсан. Бүх өнгийг хэвлэх нөхцөлд тохируулан CMYK эсвэл саарал өнгө рүү хөрвүүлнэ. ICC профайлын 2-р хувилбар шаардлагатай.
+	For print: color is converted to the output condition or keeps its own profile. Takes ICC version 2 and 4 profiles.	Хэвлэхэд зориулсан. Өнгийг хэвлэх нөхцөлд тохируулан хөрвүүлэх эсвэл өөрийнх нь профайлыг хэвээр үлдээж болно. ICC профайлын 2 ба 4-р хувилбарыг дэмжинэ.
+	For print: like PDF/X-1a, but color may also keep its own profile for the printer to convert. Needs ICC version 2 profiles.	Хэвлэхэд зориулсан. PDF/X-1a-тай адил боловч хэвлэх төхөөрөмжөөр өнгө хөрвүүлэхийн тулд анхны профайлыг нь хадгалж болно. ICC профайлын 2-р хувилбар шаардлагатай.
+	Free Space	Сул зай
+	Graphics Processor Settings	График процессорын тохиргоо
+	Hold the pointer over a tool or feature to reveal its location in the app.	Хэрэгсэл эсвэл функц дээр заагчийг аваачвал программын хаана байгааг нь харуулна.
+	ICO export is limited to 256 × 256 pixels; reduce the canvas size	ICO зургийн хэмжээ 256 × 256 пикселээс хэтрэхгүй байх ёстой. Зотонг багасгана уу
+	ICO export is limited to 256 × 256 pixels; reduce the export scale	ICO зургийн хэмжээ 256 × 256 пикселээс хэтрэхгүй байх ёстой. Экспортын масштабыг багасгана уу
+	Iconography	Дүрс тэмдгийн загвар
+	Ideal Range: {low}-{high} MB	Тохиромжтой хэмжээ: {low}–{high} МБ
+	Ignore Selection when Applying Adjustment	Тохируулга хийхдээ сонголтыг үл харгалзах
+	Images	Зургууд
+	Include Pattern	Хээг оруулах
+	International Paper	Олон улсын стандартын цаас
+	Inversion modes	Өнгө урвуулах горимууд
+	It holds no names, file paths or pictures, and nothing is sent. You save the report and decide whether to share it.	Тайланд нэр, файлын зам, зураг орохгүй. Юу ч илгээхгүй. Та тайлангаа хадгалаад хуваалцах эсэхээ өөрөө шийднэ.
+	JPEG Options:	JPEG сонголтууд:
+	Keep the document's color	Баримтын өнгийг хэвээр хадгалах
+	Layers aren't kept. Simple type and shapes on top can stay vector; the rest is flattened. Keep the document as .pcraft or .psd to edit it later.	Давхаргуудыг хадгалахгүй. Дээд талын энгийн текст, дүрс вектор хэвээр үлдэж болно. Бусдыг нь нэг давхарга болгоно. Дараа нь засварлахын тулд баримтаа .pcraft эсвэл .psd форматаар хадгална уу.
+	Learn more about export options.	Экспортын сонголтуудын талаар дэлгэрэнгүй үзэх.
+	Let PhotoCraft Use:	PhotoCraft-д ашиглуулах санах ой:
+	Light/Dark Balance	Гэрэл, сүүдрийн тэнцвэр
+	Lighten modes	Гэгээлэг болгох горимууд
+	Light…	Гэрэл…
+	Load Character Styles	Тэмдэгтийн хэв маяг ачаалах
+	Load Character Styles…	Тэмдэгтийн хэв маяг ачаалах…
+	Local (Adaptive)	Зургийн палитр (дасан зохицох)
+	Local (Perceptual)	Зургийн палитр (хараанд нийцсэн)
+	Local (Selective)	Зургийн палитр (сонгомол)
+	Location coach marks	Байршлыг зааж харуулах
+	Log (*.txt)	Бүртгэл (*.txt)
+	Lowers the amount by 1% of the available RAM.	Ашиглах боломжтой шуурхай санах ойн 1%-тай тэнцэх хэмжээгээр багасгана.
+	MB ({percent}%)	МБ ({percent}%)
+	Mobile App Design	Гар утасны аппын загвар
+	New Character Style	Тэмдэгтийн шинэ хэв маяг
+	No CMYK profile is installed. Install the printer's profile on this computer and save again.	CMYK профайл суулгаагүй байна. Хэвлэх төхөөрөмжийн профайлыг энэ компьютерт суулгаад дахин хадгална уу.
+	No source point is set. Alt-click the image with the Clone Stamp or Healing Brush to set one.	Эх цэгийг заагаагүй байна. «Хувилах тамга» эсвэл «Засварлах багс» хэрэгслийг сонгоод Alt товчийг дарсан чигээрээ зураг дээр товшиж эх цэгийг заана уу.
+	No source point is set. Option-click the image with the Clone Stamp or Healing Brush to set one.	Эх цэгийг заагаагүй байна. «Хувилах тамга» эсвэл «Засварлах багс» хэрэгслийг сонгоод Option товчийг дарсан чигээрээ зураг дээр товшиж эх цэгийг заана уу.
+	Normal modes	Энгийн горимууд
+	Not available here. Save and delete presets in the New Document window.	Энд ашиглах боломжгүй. «Шинэ баримт бичиг» цонхонд бэлэн тохиргоог хадгалах, устгах боломжтой.
+	Number of Levels	Түвшингийн тоо
+	Object Finder Mode	Объект хайгчийн горим
+	Odd Lines	Сондгой дугаартай мөрүүд
+	Opacity: {opacity}%	Тунгалаг бус байдал: {opacity}%
+	PDF Options:	PDF сонголтууд:
+	PDF/X leaves out the spot channels ({names}). A plain PDF keeps them as spot plates.	PDF/X-д тусгай өнгөний сувгууд ({names}) орохгүй. Энгийн PDF-д эдгээрийг тусгай өнгөний хэвлэх хавтан хэлбэрээр хадгална.
+	PNG-24 Options:	PNG-24 сонголтууд:
+	PNG-8 Options:	PNG-8 сонголтууд:
+	PSB large document	PSB том хэмжээний баримт
+	PSD Options:	PSD сонголтууд:
+	PSD document	PSD баримт
+	Page	Хуудас
+	Performance Report	Гүйцэтгэлийн тайлан
+	Performance report cancelled	Гүйцэтгэлийн тайлан бэлтгэхийг цуцаллаа
+	Performance report copied	Гүйцэтгэлийн тайланг хууллаа
+	Performance report ready	Гүйцэтгэлийн тайлан бэлэн боллоо
+	Performance report saved	Гүйцэтгэлийн тайланг хадгаллаа
+	PhotoCraft times a fixed set of operations on a test picture, first in the background and then in this window. This usually takes less than a minute, on a slow computer up to about three. Please leave the mouse and keyboard alone until it is done; Esc stops it.	PhotoCraft туршилтын зураг дээр ижил үйлдлүүдийг эхлээд цаана, дараа нь энэ цонхонд гүйцэтгэж, зарцуулсан хугацааг хэмжинэ. Үүнд ихэвчлэн нэг минут хүрэхгүй, удаан компьютерт гурван минут орчим шаардагдана. Шалгалт дуустал хулгана, гар бүү ашиглаарай. Зогсоох бол Esc дарна уу.
+	Press Enter to select the top tool or feature when typing in the search field. When turned off, pressing Enter shows all results.	Хайлтын талбарт бичиж байхдаа Enter дарвал хамгийн эхний хэрэгсэл эсвэл функцийг сонгоно. Энэ тохиргоог унтраавал Enter дарахад бүх үр дүнг харуулна.
+	Primaries	Үндсэн өнгөнүүд
+	Print Resolution Unit	Хэвлэх нягтралын нэгж
+	Promote to User Slice	Хэрэглэгчийн зүсмэл болгох
+	Quick select	Шуурхай сонголт
+	RAW Develop belongs to a different document	RAW боловсруулалт өөр баримтад хамаарч байна
+	Raises the amount by 1% of the available RAM.	Ашиглах боломжтой шуурхай санах ойн 1%-тай тэнцэх хэмжээгээр нэмэгдүүлнэ.
+	Recovery Interval	Сэргээх мэдээллийг хадгалах давтамж
+	Reload	Дахин ачаалах
+	Reloaded {name}: it changed on disk	{name} диск дээр өөрчлөгдсөн тул дахин ачааллаа
+	Replace gives the document's styles the settings from the file. Skip leaves them as they are.	«Солих»-ыг сонговол баримтын хэв маягуудад файл дахь тохиргоог хэрэглэнэ. «Алгасах»-ыг сонговол одоогийн тохиргоог хэвээр үлдээнэ.
+	Reset Photo Filters	Фото шүүлтүүрүүдийг анхны төлөвт нь оруулах
+	Save Log Items To	Бүртгэлийг хадгалах газар
+	Save Log Items To:	Бүртгэлийг хадгалах газар:
+	Save PDF	PDF хадгалах
+	Save Preset...	Бэлэн тохиргоог хадгалах...
+	Save in Background	Цаана хадгалах
+	Scratch Disk Preferences	Түр ажлын дискний тохиргоо
+	Screen Resolution Unit	Дэлгэцийн нягтралын нэгж
+	Search PhotoCraft	PhotoCraft дотроос хайх
+	Search settings	Хайлтын тохиргоо
+	Sections	Хэсгүүд
+	Select location to save processed images	Боловсруулсан зургуудыг хадгалах байршлаа сонгоно уу
+	Select the brush to delete first.	Эхлээд устгах багсаа сонгоно уу.
+	Select the images to process	Боловсруулах зургаа сонгоно уу
+	Set Cache Levels to 2 or higher for optimum GPU performance.	GPU-ийн гүйцэтгэлийг сайжруулахын тулд кэшийн түвшинг 2 буюу түүнээс дээш тохируулна уу.
+	Shadow Highlight Settings	Сүүдэр ба гэгээний тохиргоо
+	Shape Layer Via Copy	Хуулж дүрсний давхарга үүсгэх
+	Shape Layer Via Cut	Хайчилж дүрсний давхарга үүсгэх
+	Shift, Alt and Ctrl add options.	Shift, Alt, Ctrl товчоор нэмэлт үйлдэл хийж болно.
+	Shift, Option and Command add options.	Shift, Option, Command товчоор нэмэлт үйлдэл хийж болно.
+	Show more options	Бусад сонголтыг харуулах
+	Shows how the graphics card is used and chooses the graphics interface PhotoCraft draws through.	График картыг хэрхэн ашиглаж байгааг харуулна. Эндээс PhotoCraft-ийн дүрслэлд ашиглах график интерфэйсийг сонгож болно.
+	Slowest in the window, per frame:	Цонхонд нэг кадр дүрслэхэд хамгийн их хугацаа зарцуулсан үйлдлүүд:
+	Slowest operations:	Хамгийн удаан үйлдлүүд:
+	Smaller File	Файлын хэмжээг багасгах
+	Smaller File is not available for this color mode and bit depth. Turn on Convert to sRGB to use it.	Энэ өнгөний горим болон битийн гүнд «Файлын хэмжээг багасгах» сонголт идэвхгүй байна. Ашиглахын тулд «sRGB руу хөрвүүлэх»-ийг идэвхжүүлнэ үү.
+	Smaller File requires Metadata: None and Embed Color Profile off.	«Файлын хэмжээг багасгах»-ын тулд «Мета өгөгдөл»-өөс «Байхгүй»-г сонгож, «Өнгөний профайлыг оруулах»-ыг унтраана уу.
+	Source 1 Layer	1-р эх үүсвэрийн давхарга
+	Source 2 Layer	2-р эх үүсвэрийн давхарга
+	Startup	Эхлүүлэх үед
+	Summary	Хураангуй
+	System (Mac OS)	Системийн (Mac OS)
+	System (Windows)	Системийн (Windows)
+	TIFF Options:	TIFF сонголтууд:
+	Targa Options:	Targa тохиргоо:
+	Text File	Текст файл
+	The Layers panel filter hides this layer, so it is not selected.	«Давхаргууд» самбарын шүүлтүүр энэ давхаргыг нууж байгаа тул сонгосонгүй.
+	The Magic Eraser does not work on channels. Leave Quick Mask, then click again.	«Шидэт баллуур» суваг дээр ажиллахгүй. «Шуурхай маск» горимоос гараад дахин товшино уу.
+	The active adjustment layer has no layer mask to paint on. Add a layer mask first.	Идэвхтэй тохируулгын давхаргад будах маск алга. Эхлээд давхаргын маск нэмнэ үү.
+	The autosave interval is available.	Автоматаар хадгалах давтамжийг тохируулах боломжтой.
+	The autosave interval is disabled.	Автоматаар хадгалах давтамжийн тохиргоо идэвхгүй байна.
+	The bleed the document already contains on every side. The trim is the page without it.	Баримтын тал бүрд оруулсан тайралтын илүү зай. Үүнийг хасвал тайрсны дараах хуудасны хэмжээ гарна.
+	The clipboard holds no image	Түр санах ойд зураг алга
+	The colors are converted to this profile in the PDF. The document is not changed.	PDF-д өнгийг энэ профайлд тохируулан хөрвүүлнэ. Баримт өөрчлөгдөхгүй.
+	The colors keep the document's profile, embedded in the PDF. The printer converts them.	Өнгийг хэвээр үлдээж, баримтын профайлыг PDF-д оруулна. Хэвлэх төхөөрөмж өнгийг хөрвүүлнэ.
+	The description was typed for a document that is closed, so it was not written and nothing was printed.	Тайлбар оруулсан баримт хаагдсан тул тайлбарыг хадгалаагүй, юу ч хэвлээгүй.
+	The description was typed for another document, so it was not written and nothing was printed.	Өөр баримтад зориулан тайлбар оруулсан тул тайлбарыг хадгалаагүй, юу ч хэвлээгүй.
+	The document changed before it could be flattened.	Нэг давхарга болгохоос өмнө баримт өөрчлөгдсөн байна.
+	The document changed. Please request deletion again.	Баримт өөрчлөгдсөн байна. Устгах хүсэлтээ дахин гаргана уу.
+	The document's ICC profile could not be embedded in the PDF.	Баримтын ICC профайлыг PDF-д оруулж чадсангүй.
+	The document's profile ({profile}) can't describe its colors. Choose another with Edit > Assign Profile and save again.	Баримтын профайл ({profile}) өнгийг нь тодорхойлж чадахгүй байна. Засварлах > Өнгөний профайл оноох цэсээр өөр профайл сонгоод дахин хадгална уу.
+	The document's profile ({profile}) is ICC version {version}, which {standard} can't embed. Convert the colors, or save PDF/X-4.	Баримтын профайл ({profile}) нь ICC-ийн {version} хувилбар тул {standard} стандартаар PDF-д оруулах боломжгүй. Өнгийг хөрвүүлнэ үү эсвэл PDF/X-4 форматаар хадгална уу.
+	The document's size, color profile or spot channels changed while the PDF options were open. Save again to check them.	PDF сонголтын цонх нээлттэй байх үед баримтын хэмжээ, өнгөний профайл эсвэл тусгай өнгөний сувгууд өөрчлөгджээ. Эдгээрийг шалгахын тулд дахин хадгална уу.
+	The export format changed. Choose Export again to select a destination.	Экспортын формат өөрчлөгдсөн байна. Хадгалах байршлыг сонгохын тулд «Экспортлох»-ыг дахин сонгоно уу.
+	The file extension must match the selected export format.	Файлын өргөтгөл сонгосон экспортын форматтай тохирох ёстой.
+	The image is larger than the file. Enter a smaller size or header.	Зургийн хэмжээ файлынхаас их байна. Зургийн хэмжээ эсвэл файлын толгойн хэмжээг багасгана уу.
+	The image is saved flattened, without layers, type or transparency. Keep the document as .pcraft or .psd to edit it later.	Зургийг нэг давхарга болгож хадгалах тул тусдаа давхарга, текст болон тунгалаг байдал хадгалагдахгүй. Дараа нь засварлахын тулд баримтаа .pcraft эсвэл .psd форматаар хадгална уу.
+	The ink values of the document are kept.	Баримт дахь бэхний утгуудыг хэвээр хадгална.
+	The log file could not be created: {error}	Бүртгэлийн файлыг үүсгэж чадсангүй: {error}
+	The most memory PhotoCraft may use for open documents, their History and its caches. The oldest History states go when a document needs more. Applies at once; the memory is not reserved in advance.	Нээлттэй баримтууд, тэдгээрийн үйлдлийн түүх болон кэшэд PhotoCraft-ийн ашиглаж болох санах ойн дээд хэмжээ. Баримтад илүү их санах ой хэрэгтэй бол түүхийн хамгийн хуучин төлөвүүдийг эхэлж устгана. Тохиргоо шууд хэрэгжинэ. Санах ойг урьдчилан нөөцлөхгүй.
+	The performance report is ready. The file is plain text, so you can read it before you share it, for example in a bug report.	Гүйцэтгэлийн тайлан бэлэн боллоо. Тайлан энгийн текст файл тул бусдад илгээх, тухайлбал алдааны мэдээлэлд хавсаргахаасаа өмнө уншиж болно.
+	The performance report needs the desktop app.	Гүйцэтгэлийн тайланг зөвхөн PhotoCraft-ийн компьютерт зориулсан хувилбараар гаргана.
+	The performance report stopped because of an internal error.	Дотоод алдааны улмаас гүйцэтгэлийн тайлан бэлтгэх явц зогслоо.
+	The report holds the measured times, your processor, memory, graphics card and system version, the settings you changed, your plug-ins, and the size and layer count of open documents.	Тайланд хэмжсэн хугацаа, процессор, санах ой, график карт, системийн хувилбар, таны өөрчилсөн тохиргоо, нэмэлт өргөтгөлүүд, нээлттэй баримтуудын хэмжээ болон давхаргын тоо багтана.
+	The {set} set could not be loaded: its file was not found.	Файл нь олдоогүй тул «{set}» багцыг ачаалж чадсангүй.
+	This command isn't available in Quick Mask mode. Leave Quick Mask first.	Энэ тушаалыг «Шуурхай маск» горимд ашиглах боломжгүй. Эхлээд уг горимоос гарна уу.
+	This custom shape can't be added to a shape layer with a path operation: choose New Layer and start the drag without Shift or Alt	Замын үйлдлээр энэ тусгай дүрсийг дүрсний давхаргад нэмэх боломжгүй. «Шинэ давхарга» сонголтыг идэвхжүүлээд Shift, Alt товч даралгүй чирч эхэлнэ үү
+	This save was asked to keep the spot plates, and {standard} has none. Choose None to keep them.	Тусгай өнгөний хэвлэх хавтанг хадгалахаар сонгосон боловч {standard} стандарт үүнийг дэмждэггүй. Хавтангуудыг хадгалахын тулд «Байхгүй»-г сонгоно уу.
+	Tiff Layers	TIFF давхаргууд
+	Tone	Өнгө аяс
+	Turn on Use Graphics Processor to change these settings.	Эдгээр тохиргоог өөрчлөхийн тулд «График процессор ашиглах»-ыг идэвхжүүлнэ үү.
+	Turn the overlay on or off to quickly see the affected areas	Нөлөөлсөн хэсгүүдийг хурдан харахын тулд давхарласан дүрслэлийг асаах эсвэл унтраах
+	U.S. Paper	АНУ-ын стандартын цаас
+	Unlink Vector Mask	Вектор маскын холбоосыг салгах
+	Use Graphics Processor	График процессор ашиглах
+	Use Less Memory	Бага санах ой ашиглах
+	Use More Memory	Их санах ой ашиглах
+	Use an indexed PNG with up to 256 colors.	256 хүртэлх өнгөтэй индекст PNG ашиглана.
+	White clip	Цагаан өнгөний таслах босго
+	Working CMYK: {profile}	Ажлын CMYK: {profile}
+	You can also change your scratch disks by holding control-alt when launching PhotoCraft.	PhotoCraft-ийг эхлүүлэхдээ Control болон Alt товчийг зэрэг дарж байвал түр ажлын дискүүдийг өөрчлөх боломжтой.
+	ZIP (lossless)	ZIP (алдагдалгүй)
+	background eraser	арын дэвсгэр баллуур
+	export canvas exceeds the render limit; choose a smaller canvas	Экспортлох зотонгийн хэмжээ дүрслэх хязгаараас хэтэрсэн тул жижиг зотон сонгоно уу
+	image is too large for indexed PNG conversion; choose a smaller image size	Зураг индекст PNG руу хөрвүүлэхэд хэт том байна. Зургийн хэмжээг багасгана уу
+	remove tool	арилгах хэрэгсэл
+	{app} Edit Log	{app} программын засварын бүртгэл
+	{error} The path a save wrote stays in the document: Edit › Undo, once it can, takes it back.	{error} Хадгалах үед бичсэн зам баримтад үлдэнэ. Боломжтой болмогц Засварлах › Буцаах тушаалаар уг өөрчлөлтийг буцааж болно.
+	{file} could not be loaded.	«{file}» файлыг ачаалж чадсангүй.
+	{format} can't keep everything this document has. Use File › Save a Copy to save it as {format}.	{format} формат энэ баримтын бүх мэдээллийг хадгалж чадахгүй. {format} форматаар хадгалахын тулд Файл › Хуулбар хадгалах тушаалыг ашиглана уу.
+	{mb} MB ({percent}%)	{mb} МБ ({percent}%)
+	{name} changed on disk and can't be read: {error}	Диск дээр өөрчлөгдсөн «{name}» файлыг уншиж чадсангүй: {error}
+	{side} pixel icon	{side} пикселийн дүрс тэмдэг
+	{size}GB	{size} ГБ
+	{standard} needs an ICC version 2 or 4 profile. Choose the printer's profile as the destination.	{standard} стандартад ICC профайлын 2 эсвэл 4-р хувилбар шаардлагатай. Зорилтот профайлаар хэвлэх төхөөрөмжийн профайлыг сонгоно уу.
+	{standard} needs an ICC version 2 profile. Choose the printer's profile as the destination, or save PDF/X-4.	{standard} стандартад ICC профайлын 2-р хувилбар шаардлагатай. Зорилтот профайлаар хэвлэх төхөөрөмжийн профайлыг сонгох эсвэл PDF/X-4 форматаар хадгална уу.
+	{tool} (click and hold to reveal)	{tool} (харахын тулд хулганы товчийг удаан дарна уу)
+	“{name}” changed on disk. Reload it?	«{name}» диск дээр өөрчлөгджээ. Дахин ачаалах уу?
+@plural	{n} character style loaded|{n} character styles loaded	Тэмдэгтийн {n} хэв маяг ачааллаа|Тэмдэгтийн {n} хэв маяг ачааллаа
+@plural	{n} style in this file is a duplicate: the document already has a style with its name.|{n} styles in this file are duplicates: the document already has styles with their names.	Энэ файлын {n} хэв маягийн нэр баримт дахь хэв маягийн нэртэй давхцаж байна.|Энэ файлын {n} хэв маягийн нэр баримт дахь хэв маягийн нэртэй давхцаж байна.
+@plural	{n} style is unique and will be added.|{n} styles are unique and will be added.	Давхцаагүй {n} хэв маягийг нэмнэ.|Давхцаагүй {n} хэв маягийг нэмнэ.

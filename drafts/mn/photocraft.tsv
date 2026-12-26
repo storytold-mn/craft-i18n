@@ -21,6 +21,7 @@
 	120%
 	125%
 	15 fps
+	150 frames @ 30 fps
 	150%
 	16 Bit
 	16 Bits
@@ -50,6 +51,7 @@
 	32 Bits
 	32 Bits/Channel
 	32 bit (float)
+	32-Bit Preview Options
 	32-bit Preview Options
 	32-bit Preview Options…
 	32bit
@@ -73,6 +75,7 @@
 	8 Bits
 	8 Bits/Channel
 	8 Columns
+	8 bits per channel
 	80%
 	85%
 	90%
@@ -81,6 +84,8 @@
 	95%
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}
 	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.
+	A Calculations source or the target changed. Return to the original document or reopen the dialog.
+	A PDF can't hold this document's color mode. Convert the document with Image > Mode and save again.
 	A Save Images is still running
 	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.
 	A brush preset keeps everything such a tool preset keeps, and also shows a stroke preview and can be sorted into groups.
@@ -100,9 +105,12 @@
 	A menu set file was not read: {error}
 	A picked document is no longer a grayscale document of the same size.
 	A picked document is no longer open.
+	A plain PDF for viewing and for printers that don't ask for PDF/X. The image keeps its color and its embedded profile.
+	A plain PDF keeps the document's color. Choose a PDF/X standard to set the printer's output condition and the bleed.
 	A save to {name} is still running; try again when it finishes
 	A tool preset keeps the tool together with its options.
 	A tool preset with this name already exists
+	A {bleed} mm bleed leaves no trim on this {width} × {height} mm page.
 	A:
 	ACES
 	AHD (adaptive homogeneity)
@@ -123,6 +131,7 @@
 	Action playback failed: {error}
 	Action playback stopped
 	Active Layers
+	Active?
 	Actual Color
 	Actual Pixels
 	Actual Size uses Screen Resolution because the display's physical size is unavailable
@@ -156,12 +165,14 @@
 	Add a layer style
 	Add a mask  (from the selection; {key} inverts)
 	Add a mask  (from the selection; ⌥ inverts)
+	Add a new adjustment
 	Add an adjustment
 	Add artboard
 	Add beauty precomp from the AOVs
 	Add disk
 	Add from device
 	Add image
+	Add new adjustment
 	Add or generate images
 	Add pair
 	Add space after paragraph
@@ -214,6 +225,8 @@
 	Adobe-rgb-compat
 	Advanced Blending
 	Advanced Controls
+	Advanced Graphics Processor Settings
+	Advanced Settings…
 	Adwaita
 	Adwaita (Dark)
 	Adwaita (Light)
@@ -302,6 +315,7 @@
 	Answer the open question first, then convert the smart object again.
 	Answer the open question first, then delete the group again.
 	Answer the open question first, then delete the tool preset again.
+	Answer the open question first, then load the styles again.
 	Answer the open question first, then try again.
 	Answer the open question first.
 	Answer the unsaved-changes prompt first
@@ -334,8 +348,10 @@
 	Apply Previous Settings
 	Apply Vanishing Point ({key})
 	Apply auto tone
+	Apply effect at canvas bounds
 	Apply mask to layer before removing?
 	Apply next selected layer comp
+	Apply or reset the Remove strokes first
 	Apply previous selected layer comp
 	Apply the pen's tilt and rotation to the tip shape
 	Apply the removal ({key})
@@ -372,6 +388,7 @@
 	Artboard Content Only
 	Artboard Guides
 	Artboard Names
+	Artboard Size
 	Artboard Tool
 	Artboard from Group
 	Artboard from Group…
@@ -387,6 +404,7 @@
 	Artist
 	As Is keeps the original image size, even if the image extends beyond the layer.
 	As Typed
+	As in the document
 	As:
 	Ask
 	Ask Before Saving Saved Embedded
@@ -429,6 +447,7 @@
 	Auto-Blend Layers…
 	Auto-Hide
 	Auto-Leading
+	Auto-Select Parameter
 	Auto-Select:
 	Auto-Show Hidden Panels
 	Auto-leading %
@@ -440,17 +459,22 @@
 	Automatically Check for Updates
 	Automatically Create First Snapshot
 	Automatically Create New Snapshot When Saving
+	Automatically Save Recovery Information Every
 	Automatically level near-horizontal line segments
 	Automatically straighten and level
 	Automatically straighten near-vertical line segments
 	Autosave
 	Autosave failed: {error}
+	Autosave is available.
+	Autosave is off while background saving is off.
 	Autosave minutes
+	Available RAM: {ram} MB
 	Average the colors of all visible layers, not just this one
 	Avoid Widows/Orphans
 	BGR
 	BLANK DOCUMENT PRESETS ({n})
 	BMP
+	BMP Options:
 	Back
 	Backend: {backend} ({type})
 	Background (Default)
@@ -485,6 +509,7 @@
 	Bevel & Emboss
 	Bevel & Emboss…
 	Bicubic (smooth gradients)
+	Bicubic Auto
 	Bicubic Automatic
 	Bicubic Sharper
 	Bicubic Sharper (reduction)
@@ -502,6 +527,7 @@
 	Black Matte
 	Black Point Compensation
 	Black and White
+	Black clip
 	Black, White
 	Blackletter
 	Blade Curvature
@@ -519,6 +545,7 @@
 	Blend RGB Colors Using Gamma 1.0
 	Blend Text Colors Using Gamma
 	Blend Text Gamma
+	Blend mode: {mode}
 	Blending
 	Blending Options
 	Blending Options ({filter})
@@ -605,6 +632,7 @@
 	Build-up
 	Bulgarian
 	Bulleted list
+	Bullets and Numbering
 	Bundle Arrow-Key Nudges
 	Burn
 	Burn Tool
@@ -629,6 +657,7 @@
 	Cache Tile Size changed.
 	Cache levels
 	Cache tile size
+	Calculating file size…
 	Calculating…
 	Calculations
 	Calculations…
@@ -655,14 +684,18 @@
 	Cancelled placing {name}
 	Cancelled {label}
 	Candle Light
+	Cannot erase to history because the source history state has no matching channel.
 	Cannot erase to history because the source history state has no matching layer.
+	Cannot erase to history because the source history state has no matching mask.
 	Canvas Color
 	Canvas Extension
 	Canvas Extension Color
 	Canvas Guides
+	Canvas Height
 	Canvas Size
 	Canvas Size…
 	Canvas Texture
+	Canvas Width
 	Canvas border
 	Canvas color
 	Canvas custom color
@@ -696,6 +729,7 @@
 	Changes Saved
 	Changes all layers below. Click to change only the layer below.
 	Changes have not been saved.
+	Changes made since it was last saved will be lost.
 	Changes only the layer below. Click to change all layers below.
 	Changes undone.
 	Change…
@@ -761,6 +795,7 @@
 	Choose the folder containing source images
 	Choose the layer you're defining this variable for.
 	Choose the pattern to heal with
+	Choose the script file that runs when the event happens. Browse… opens a file picker for script files.
 	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.
 	Choose two or more files to compute the statistics operation on.
 	Choose two or more files to load into an image stack.
@@ -843,6 +878,8 @@
 	Click to restore the current colour
 	Click to sample the foreground color  ·  {key}-click for background
 	Click to sample the foreground colour  ·  {key}-click for background
+	Click to select neighboring pixels of a similar color, or drag a selection outline to move it; Shift, Alt and Ctrl add options.
+	Click to select neighboring pixels of a similar color, or drag a selection outline to move it; Shift, Option and Command add options.
 	Click to set the first fastening point; Shift, Alt and Ctrl add options.
 	Click to set the first fastening point; Shift, Option and Command add options.
 	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out
@@ -877,9 +914,11 @@
 	Clone source overlay
 	Clone source set at {x}, {y}
 	Clone source {n} ({key}-click with Clone Stamp to set)
+	Close Advanced Graphics Processor Settings first.
 	Close All Other Groups
 	Close Other Panels in Group
 	Close Others
+	Close Search
 	Close Style Options
 	Close Tab Group
 	Close This Group
@@ -888,6 +927,7 @@
 	Close the current confirmation before changing modes.
 	Close the end-of-search message to continue
 	Close the open dialog before opening a history copy.
+	Close the save dialog first.
 	Closed document
 	Cloud
 	Clouds
@@ -911,6 +951,7 @@
 	Color Blindness — Deuteranopia-type
 	Color Blindness — Protanopia-type
 	Color Burn (Paint.NET)
+	Color Conversion
 	Color Decontaminate
 	Color Decontaminate…
 	Color Detail
@@ -975,6 +1016,7 @@
 	Colors to use for the transparency background
 	Column size used for Crop and Image Size
 	Combine Shapes
+	Combine Slices
 	Comic Book
 	Command Palette
 	Commit
@@ -995,6 +1037,7 @@
 	Commit warp ({key})
 	Commit warp (↩)
 	Common
+	Component modes
 	Compose
 	Concavity
 	Concise
@@ -1014,6 +1057,7 @@
 	Consolidate All to Here
 	Consolidate All to Tabs
 	Constant
+	Constrain Path Dragging
 	Constrain Within
 	Constrain proportions
 	Constraints
@@ -1031,6 +1075,7 @@
 	Content-Aware Move tool
 	Content-Aware Scale
 	Content-aware fill
+	Contents
 	Contents:
 	Contextual
 	Contextual Alternates
@@ -1038,8 +1083,10 @@
 	Contiguous
 	Contour
 	Contour Editor
+	Contours
 	Contract
 	Contract…
+	Contrast modes
 	Contrasty
 	Contributors: {contributors} · Commits: {commits}
 	Control
@@ -1057,6 +1104,7 @@
 	Convert Point tool
 	Convert Profile to sRGB
 	Convert Tool Presets
+	Convert Warp Anchor Point
 	Convert for Smart Filters
 	Convert to Alpha Channel
 	Convert to Brush Preset
@@ -1079,6 +1127,7 @@
 	Convert to Working CMYK
 	Convert to Working Gray
 	Convert to Working RGB
+	Convert to destination
 	Convert to srgb
 	Convert to the working space ({profile})
 	Converted to a linked Smart Object
@@ -1114,19 +1163,25 @@
 	Correct Vignette
 	Correction Options
 	Could not check for updates.
+	Could not complete the Box Blur command because the selected area is empty.
 	Could not complete the Free Transform command because the layer is locked.
 	Could not complete the command because the selected area is empty.
 	Could not complete your request because its group is locked
+	Could not complete your request because the target layer is hidden.
 	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.
 	Could not complete your request because the tool has an unavailable adjustment type selected for the current image mode.
 	Could not create a new sampler because the maximum number of samplers is {max}.
 	Could not define the custom shape because the current path is empty.
+	Could not flip because linked layers are locked.
+	Could not flip because the layer is locked.
 	Could not open
 	Could not open "{name}" because PhotoCraft does not recognize this type of file.
 	Could not open the Image Processor settings file.
 	Could not parse the file contents as a data set.
 	Could not read Image Processor settings: {error}
 	Could not rename the action: {error}
+	Could not rotate because linked layers are locked.
+	Could not rotate because the layer is locked.
 	Could not set the clone source because it does not work with Indexed Color images (convert image to RGB Color mode to edit).
 	Could not transform because the layer is locked.
 	Could not transform: the layer is empty
@@ -1138,6 +1193,7 @@
 	Could not use the Content-Aware Move tool because the layer is locked.
 	Could not use the Content-Aware Move tool because the selected area is empty.
 	Could not use the Content-Aware Move tool because the target layer is hidden.
+	Could not use the Direct Selection tool because the layer is locked.
 	Could not use the background eraser because it does not work with 32 bit per channel images (convert image to 8 or 16 bit per channel to edit).
 	Could not use the background eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).
 	Could not use the brush tool because the target channel is hidden.
@@ -1187,6 +1243,7 @@
 	Create Ellipse
 	Create Layer
 	Create Multiple Picture Packages
+	Create New Fields By
 	Create Plane
 	Create Polygon
 	Create Rectangle
@@ -1295,6 +1352,7 @@
 	Custom…
 	Cutout
 	Cuts the image into slices for export.
+	Cutting a path segment is not supported yet. Select its anchor points instead.
 	Cw
 	Cyan  ·  Red
 	Cyans
@@ -1309,6 +1367,7 @@
 	D1/DV PAL (1.09)
 	D1/DV PAL Widescreen (1.46)
 	DDS Options
+	DVCPRO HD 1080 (1.5)
 	DVCPRO HD 1080/HDV 1080 (1.5)
 	Dab
 	Daisies
@@ -1320,6 +1379,7 @@
 	Darken Amount:
 	Darken Interface
 	Darken Only
+	Darken modes
 	Darkens the area you paint over.
 	Darker
 	Darker Color
@@ -1413,8 +1473,10 @@
 	Delete Pins
 	Delete Pixel Aspect Ratio
 	Delete Pixel Aspect Ratio…
+	Delete Preset...
 	Delete Preset…
 	Delete Shortcut
+	Delete Slice
 	Delete Smart Filters
 	Delete Snapshot
 	Delete Timeline
@@ -1434,8 +1496,10 @@
 	Delete layer?
 	Delete note
 	Delete path
+	Delete selected character styles?
 	Delete selected measurements
 	Delete style
+	Delete the character style "{name}"?
 	Delete the current set of menus
 	Delete the currently selected count group
 	Delete the group “{group}” and its brushes?
@@ -1464,6 +1528,7 @@
 	Detail
 	Detailed
 	Detect Faces
+	Detected Graphics Processor:
 	Determines if pixel data outside the crop box is retained or deleted
 	Determines the spread of replaced color
 	Devanagari
@@ -1522,6 +1587,7 @@
 	Distribute:
 	Distribution
 	Dither
+	Divide Slice…
 	Divide…
 	Do not append "copy" to filename when saving a copy
 	Do not erase the foreground swatch color
@@ -1538,6 +1604,8 @@
 	Document Size
 	Document Sizes
 	Document Tab
+	Document Type
+	Document: {profile}
 	Documentation
 	Documents must be saved before they can be merged.
 	Documents saved: {saved}
@@ -1562,6 +1630,7 @@
 	Double click to change Quick Mask Mode options
 	Drag (lasso) or click points (polygonal) · {add} add · {sub} subtract
 	Drag a box or click four corners · drag the corners onto the edges of a skewed shape · {commit} commits · Esc cancels
+	Drag a box, or click its four corners, to set the area to crop.
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} center) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · {commit} commits · Esc cancels
@@ -1584,6 +1653,8 @@
 	Drag to move the color sampler.
 	Drag to move the color sampler; Alt deletes it.
 	Drag to move the color sampler; Option deletes it.
+	Drag to move the crop area. Enter applies the crop; Escape cancels it.
+	Drag to move the crop area. Return applies the crop; Escape cancels it.
 	Drag to move the layer
 	Drag to move the layer or a copy of the selection.
 	Drag to move the layer or selection in 45 degree steps.
@@ -1595,12 +1666,16 @@
 	Drag to pan · Scroll to zoom · Double-click to fit
 	Drag to rotate the box. Enter applies the transform; Escape cancels it.
 	Drag to rotate the box. Return applies the transform; Escape cancels it.
+	Drag to rotate the crop area. Enter applies the crop; Escape cancels it.
+	Drag to rotate the crop area. Return applies the crop; Escape cancels it.
 	Drag to scale the box from its corner. Enter applies the transform; Escape cancels it.
 	Drag to scale the box from its corner. Return applies the transform; Escape cancels it.
 	Drag to scroll the image in any direction.  Alt and Ctrl give more options
 	Drag to scroll the image in any direction.  Option and Command give more options
 	Drag to skew the box. Enter applies the transform; Escape cancels it.
 	Drag to skew the box. Return applies the transform; Escape cancels it.
+	Drag to skew the crop area. Enter applies the crop; Escape cancels it.
+	Drag to skew the crop area. Return applies the crop; Escape cancels it.
 	Drag to turn the view in the direction you move.  Hold Alt or Ctrl for more options.
 	Drag to turn the view in the direction you move.  Hold Option or Command for more options.
 	Drag: draw freehand · Release on the start point: close
@@ -1623,7 +1698,9 @@
 	Draws smooth paths from the points you click.
 	Draws stars with as many points as you set.
 	Draws straight lines and arrows.
+	Draws the canvas on the graphics card when one works here, and on the processor otherwise. Applies at next launch; turning it off also moves RAW Develop to the processor at once.
 	Draws triangles.
+	Drive
 	Driver: {driver}
 	Drop an image or PSD anywhere to open it.
 	Drop files to open them
@@ -1670,9 +1747,12 @@
 	Edge Fidelity
 	Edit Adjustment…
 	Edit Brush…
+	Edit Description
+	Edit Log Items
 	Edit Pins
 	Edit Plane
 	Edit Selected Guides
+	Edit Slice Options…
 	Edit Toolbar…
 	Edit Type
 	Edit in Quick Mask Mode
@@ -1682,6 +1762,7 @@
 	Edit settings copied
 	Edit › Keyboard Shortcuts › Reset All to Defaults undoes an import.
 	Edit › Paste
+	Edit...
 	Edited
 	Edits
 	Edits that change the whole document, such as a layer's blend mode, opacity or visibility, redraw all of it.
@@ -1741,8 +1822,10 @@
 	Enter a name for the tool preset
 	Enter a pixel value between {low} and {high}. The previous value was kept.
 	Enter applies the transform; Escape cancels it.
+	Enter both a width and a height.
 	Enter description…
 	Enter text to find
+	Enter the path of the script file that runs when the event happens.
 	Entire Document
 	Entire Image
 	Entropy
@@ -1763,12 +1846,14 @@
 	Errors
 	Esc to cancel
 	Essentials
+	Essentials (Default)
 	Estimated file size
 	Estonian
 	Europe General Purpose 3
 	Europe Prepress 3
 	Europe Web/Internet 2
 	Even Color Weights
+	Even Lines
 	Event
 	Exactly
 	Exclude Overlapping Shapes
@@ -1806,6 +1891,7 @@
 	Export Swatches…
 	Export clipboard
 	Export files to an assets folder next to the current document
+	Export preview
 	Export selected measurements (CSV)
 	Export the mockup to a different file to preserve the editable original.
 	Export/Import Presets
@@ -1856,6 +1942,7 @@
 	Feather Radius
 	Feather Radius (pixels):
 	Feather Radius:
+	Feather Selection
 	Feather…
 	Fewer Points
 	Fiber Length
@@ -1902,6 +1989,7 @@
 	Fill options
 	Fill path with foreground color
 	Fill scales the image proportionally to cover the layer. Extra pixels may extend beyond its edges.
+	Fill selection
 	Fill the expanded area with your background color or transparent pixels
 	Fill the outline, stroke it, or both (Fill & Stroke strokes in the background color)
 	Fill with Background Color
@@ -1913,6 +2001,7 @@
 	Fill with {mode}-neutral color (50% gray)
 	Fill with {mode}-neutral color (black)
 	Fill with {mode}-neutral color (white)
+	Fill: {fill}%
 	Fills or strokes an outline you draw.
 	Fills pixels of a similar color with the foreground color.
 	Fills with a blend between colors along a line you drag.
@@ -1923,6 +2012,7 @@
 	Filmstrip Orientation
 	Filter Gallery
 	Filter Gallery…
+	Filter Mask
 	Filter Options
 	Filter Stars
 	Filter for adjustment layers
@@ -1942,6 +2032,7 @@
 	Find and Replace Text
 	Find and Replace Text is not available right now
 	Find and Replace Text…
+	Find tools, help, and more
 	Fine
 	Finger Painting
 	Finish the pending editor operation before opening a copy.
@@ -1964,6 +2055,7 @@
 	Fit on Screen
 	Fit scales the whole image inside the layer without changing its proportions.
 	Fit to Window
+	Fit to screen
 	Fix the red plane first: its corners must form a convex quad
 	Fixed Ratio
 	Fixed Size
@@ -1986,6 +2078,7 @@
 	Flatten Frames Into Clips
 	Flatten Frames Into Layers
 	Flatten Image
+	Flattening the image discards its hidden layers. Flatten it anyway?
 	Flip Canvas Horizontal
 	Flip Canvas Vertical
 	Flip X
@@ -2012,6 +2105,9 @@
 	Font preview
 	Font preview:
 	Font size presets
+	For print: all color is CMYK or gray, converted to the printer's output condition. Needs an ICC version 2 profile.
+	For print: color is converted to the output condition or keeps its own profile. Takes ICC version 2 and 4 profiles.
+	For print: like PDF/X-1a, but color may also keep its own profile for the printer to convert. Needs ICC version 2 profiles.
 	Foreground
 	Foreground Color
 	Foreground Level
@@ -2030,6 +2126,7 @@
 	Frame from Layers…
 	Frame tool
 	Frame {current} / {total}
+	Free Space
 	Free Transform Path
 	Free Transform Points
 	Free Transform a Copy
@@ -2155,6 +2252,7 @@
 	Graphic Pen
 	Graphic and Web
 	Graphic and web
+	Graphics Processor Settings
 	Graphics adapter
 	Graphics adapter: {adapter}
 	Graphics memory: {size}
@@ -2297,6 +2395,7 @@
 	History state
 	History states
 	Hold Alt while drawing for straight segments
+	Hold the pointer over a tool or feature to reveal its location in the app.
 	Hold to see the image without this layer's latest changes.
 	Horizontal Centers
 	Horizontal Distortion
@@ -2333,15 +2432,20 @@
 	Hyphenate
 	IBM PC
 	ICC Profile
+	ICO export is limited to 256 × 256 pixels; reduce the canvas size
+	ICO export is limited to 256 × 256 pixels; reduce the export scale
 	ICO is limited to 256 × 256 pixels
 	ISO
 	ISO Speed
 	ISO:
 	Icelandic
+	Iconography
+	Ideal Range: {low}-{high} MB
 	If you can't see the system file picker, you can continue in PhotoCraft. Its file picker shows only folders PhotoCraft already has access to.
 	If you continue, saving over the original may permanently discard unreadable data. Save a copy to keep the original.
 	If you continue, you will change these shortcuts already in use:
 	Ignore Accents
+	Ignore Selection when Applying Adjustment
 	Ignore adjustment layers
 	Ignore exif profile tag
 	Ignore sidecar XMP files
@@ -2406,6 +2510,7 @@
 	Include Color
 	Include ICC Profile
 	Include Overlapping Areas
+	Include Pattern
 	Include Subfolders
 	Include Tool Settings
 	Include in playback
@@ -2460,6 +2565,7 @@
 	Interface Options…
 	Interface…
 	Interleaved
+	International Paper
 	Internet Standard RGB
 	Internet Standard RGB (sRGB)
 	Interpolation:
@@ -2488,6 +2594,7 @@
 	Invalid {mode} profile
 	Inverse
 	Inverse Selection
+	Inversion modes
 	Invert All
 	Invert Selection
 	Invert has no settings.
@@ -2497,12 +2604,14 @@
 	Iris Blur
 	Iris Blur…
 	Isolate Layers
+	It holds no names, file paths or pictures, and nothing is sent. You save the report and decide whether to share it.
 	It takes a firm press to paint at full strength.
 	Its layers need {needed} of GPU memory; the budget leaves them {budget}.
 	Its saves are left out of the action being recorded. Record File › Save on each document instead.
 	Ivy
 	JPEG
 	JPEG Options
+	JPEG Options:
 	Jag
 	Japan Color for Newspaper
 	Japan General Purpose 2
@@ -2529,6 +2638,7 @@
 	Keep Waiting
 	Keep pattern upright
 	Keep proportions
+	Keep the document's color
 	Keep the same source offset between strokes
 	Keep the smart filters? Yes applies them to the pixels of the converted layers; No discards them.
 	Keep the smart object's transform on the converted layers?
@@ -2606,6 +2716,7 @@
 	Layer rollover
 	Layer visibility
 	Layers Panel Options
+	Layers aren't kept. Simple type and shapes on top can stay vector; the rest is flattened. Keep the document as .pcraft or .psd to edit it later.
 	Layers to Files
 	Layers to Files needs a document with multiple layers.
 	Layers to Files…
@@ -2615,6 +2726,7 @@
 	Leaf Color
 	Learn
 	Learn More
+	Learn more about export options.
 	Leave as is (don't color manage)
 	Leave empty for automatic size
 	Leaves Amount
@@ -2639,6 +2751,7 @@
 	Lens Flare…
 	Lens Info
 	Let Agents Connect
+	Let PhotoCraft Use:
 	Letter Spacing
 	Level Based
 	Level:
@@ -2650,13 +2763,16 @@
 	Light X
 	Light Y
 	Light Z
+	Light/Dark Balance
 	Lighten Grout
 	Lighten Interface
 	Lighten Only
+	Lighten modes
 	Lightens the area you paint over.
 	Lighter
 	Lighting Effects…
 	Lights
+	Light…
 	Limit Playback
 	Limits
 	Limits all of PhotoCraft to this share of the computer's memory; the per-document limit above still applies to each document's History. At the default 70% with the default limit, PhotoCraft sizes itself to the memory it finds free. Applies at once.
@@ -2699,6 +2815,8 @@
 	Load Abstract Profile…
 	Load Actions…
 	Load Brush
+	Load Character Styles
+	Load Character Styles…
 	Load Contact Sheet Settings
 	Load Contours…
 	Load Default Type Styles
@@ -2730,9 +2848,13 @@
 	Loading fonts…
 	Loading…
 	Load…
+	Local (Adaptive)
+	Local (Perceptual)
+	Local (Selective)
 	Local Adaptation
 	Localize Color Clusters
 	Localized Color Clusters
+	Location coach marks
 	Lock All
 	Lock Group
 	Lock Image Pixels
@@ -2750,6 +2872,7 @@
 	Lock: keep these settings when picking another preset
 	Locked by group
 	Log (*.TXT)
+	Log (*.txt)
 	Log Errors To File
 	Log Errors to File
 	Logical Length:
@@ -2765,10 +2888,12 @@
 	Low-Latency Drawing (vsync off, applies at next launch)
 	Lower
 	Lowercase extension
+	Lowers the amount by 1% of the available RAM.
 	Lum
 	Luminance Detail
 	Luminance Smoothness
 	Lut
+	MB ({percent}%)
 	Mac
 	Mac Crisp
 	Mac LCD
@@ -2932,6 +3057,7 @@
 	Mixer Brush
 	Mixer Brush Tool
 	Mixer Brush tool
+	Mobile App Design
 	Mockup Settings
 	Modifier Keys
 	Modify Date
@@ -3019,6 +3145,7 @@
 	New Brush Preset…
 	New Channel
 	New Channel…
+	New Character Style
 	New Crop Preset
 	New Crop Preset…
 	New Document With Mask
@@ -3077,6 +3204,7 @@
 	Next frame
 	Next note
 	No Adv. Blending
+	No CMYK profile is installed. Install the printer's profile on this computer and save again.
 	No Color Management
 	No Cursor While Painting
 	No Image
@@ -3142,6 +3270,8 @@
 	No similar fonts: the current font doesn't say what it looks like.
 	No sky was detected
 	No slices are selected. Click a slice in the preview to select it.
+	No source point is set. Alt-click the image with the Clone Stamp or Healing Brush to set one.
+	No source point is set. Option-click the image with the Clone Stamp or Healing Brush to set one.
 	No step is waiting.
 	No subject found — try Object Selection or the Lasso
 	No subject found — try a rectangle around the object
@@ -3159,6 +3289,7 @@
 	None found, no replacements made.
 	Nonlinear History
 	Normal Brush Tip
+	Normal modes
 	Normal tip
 	North America General Purpose 2
 	North America Newspaper
@@ -3173,6 +3304,7 @@
 	Not Visible
 	Not a web color: click for the nearest web color
 	Not a web colour: click for the nearest web colour
+	Not available here. Save and delete presets in the New Document window.
 	Not available yet
 	Not enough grayscale documents for this mode.
 	Not in Dictionary:
@@ -3196,6 +3328,7 @@
 	Nudge Bundle Pause (ms)
 	Number Layers
 	Number Of Levels
+	Number of Levels
 	Numbered list
 	Numbers
 	Numbers the things you click on, to count them.
@@ -3203,12 +3336,14 @@
 	Object Aware
 	Object Aware needs a segmentation model, which isn't available yet
 	Object Finder
+	Object Finder Mode
 	Object Name / Title
 	Object Selection Tool
 	Object Selection found nothing there — try a tighter rectangle
 	Object Selection tool
 	Object Subtract
 	Ocean Ripple
+	Odd Lines
 	Odia
 	Off: the speed of the pointer sets the spacing
 	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.
@@ -3235,6 +3370,7 @@
 	Opacity must be between 0% and 100%.
 	Opacity stops
 	Opacity stops: edit the gradient's opacity stops instead of its colour stops
+	Opacity: {opacity}%
 	Open AI Integrations
 	Open As
 	Open As…
@@ -3332,10 +3468,17 @@
 	Overscroll
 	PAL/SECAM
 	PDF
+	PDF Options:
 	PDF Presentation…
+	PDF/X leaves out the spot channels ({names}). A plain PDF keeps them as spot plates.
 	PNG
+	PNG-24 Options:
+	PNG-8 Options:
 	PRESET DETAILS
+	PSB large document
 	PSD
+	PSD Options:
+	PSD document
 	Package
 	Page Setup…
 	Paint Bucket Tool
@@ -3442,6 +3585,11 @@
 	Per-document RAM limit (MB)
 	Percentile:
 	Perceptual
+	Performance Report
+	Performance report cancelled
+	Performance report copied
+	Performance report ready
+	Performance report saved
 	Performance…
 	Permission denied
 	Persian
@@ -3477,6 +3625,7 @@
 	PhotoCraft keeps retrying; until a save succeeds, preference changes are lost when it closes.
 	PhotoCraft on GitHub
 	PhotoCraft sets every type layer with one text engine: it shapes complex scripts and mixes right-to-left with left-to-right text on the same line.
+	PhotoCraft times a fixed set of operations on a test picture, first in the background and then in this window. This usually takes less than a minute, on a slow computer up to about three. Please leave the mouse and keyboard alone until it is done; Esc stops it.
 	PhotoCraft tutorials
 	PhotoCraft website
 	PhotoCraft {version} is available.
@@ -3594,6 +3743,7 @@
 	Preset Name:
 	Preset Type
 	Preset options
+	Press Enter to select the top tool or feature when typing in the search field. When turned off, pressing Enter shows all results.
 	Press F or Escape to return to Standard Screen Mode.
 	Press Tab to show or hide the panels. Move the pointer to a screen edge to reveal a hidden panel.
 	Press keys
@@ -3616,10 +3766,12 @@
 	Previous Document
 	Previous frame
 	Previous note
+	Primaries
 	Prime105
 	Prime35
 	Print One Copy
 	Print Resolution
+	Print Resolution Unit
 	Print Resolution:
 	Print Settings…
 	Print Size
@@ -3657,6 +3809,7 @@
 	Profile Mismatches: Ask When Opening
 	Projection
 	Promote
+	Promote to User Slice
 	Proof Colors
 	Proof Setup…
 	Properties: show the layer's settings in the Properties panel
@@ -3702,6 +3855,7 @@
 	Quick Sync
 	Quick export format
 	Quick export location
+	Quick select
 	Quit
 	Quit PhotoCraft
 	Quit {app}
@@ -3716,6 +3870,7 @@
 	RAW Develop Filter
 	RAW Develop Filter ({layer})
 	RAW Develop Filter…
+	RAW Develop belongs to a different document
 	RAW Develop is already open
 	RAW Develop isn't open
 	RAW Develop…
@@ -3725,6 +3880,7 @@
 	Radial Symmetry
 	Radius X
 	Radius Y
+	Raises the amount by 1% of the available RAM.
 	Rake
 	Ran script {name}
 	Random Fill
@@ -3766,6 +3922,7 @@
 	Recover on launch
 	Recovered {name}
 	Recovery
+	Recovery Interval
 	Rectangle tool
 	Rectangular Marquee Tool
 	Rectangular Marquee tool
@@ -3802,6 +3959,7 @@
 	Relink to File…
 	Relinked Smart Object
 	Reload Frame
+	Reloaded {name}: it changed on disk
 	Remember Settings
 	Remember this choice for future images
 	Remember to disable the printer's color management in the print settings dialog box.
@@ -3875,6 +4033,7 @@
 	Replace all missing fonts with the default font
 	Replace current pixel aspect ratios with the default values?
 	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.
+	Replace gives the document's styles the settings from the file. Skip leaves them as they are.
 	Replace it with this document, or cancel and use File › Save As to keep both.
 	Replace sets them in the default font so you can edit now. Manage handles the missing fonts of the whole document.
 	Replace the Shape's Path?
@@ -3896,6 +4055,7 @@
 	Reset Depth
 	Reset Essentials
 	Reset GPU Backend
+	Reset Photo Filters
 	Reset Pixel Aspect Ratios…
 	Reset Preferences On Quit
 	Reset Section
@@ -4061,8 +4221,12 @@
 	Save Images failed: {error}
 	Save Images stopped. Images saved: {written} of {count}
 	Save Images stopped; the images saved before are kept
+	Save Log Items To
+	Save Log Items To:
+	Save PDF
 	Save Path
 	Save Pixel Aspect Ratio
+	Save Preset...
 	Save Settings…
 	Save Set…
 	Save Tool Presets…
@@ -4081,6 +4245,7 @@
 	Save failed: {error}
 	Save for Web (Legacy)
 	Save for Web (Legacy)…
+	Save in Background
 	Save in background
 	Save selection as channel
 	Save the changes to this set
@@ -4127,12 +4292,14 @@
 	Scatter
 	Scattering
 	Scope
+	Scratch Disk Preferences
 	Scratch Size Limit (MB, 0 = No Limit)
 	Scratch Sizes
 	Scratch disk order
 	Scratch disks
 	Scratch: {size}
 	Screen Resolution
+	Screen Resolution Unit
 	Screen resolution
 	Script
 	Script Alert
@@ -4152,6 +4319,7 @@
 	Search All Layers
 	Search All Layers is not available while editing type
 	Search Brushes
+	Search PhotoCraft
 	Search and select fonts
 	Search commands
 	Search commands (⌘K)
@@ -4165,12 +4333,14 @@
 	Search in Taskspaces
 	Search in Tools
 	Search menus
+	Search settings
 	Search settings…
 	Searching fonts...
 	Search…
 	Second
 	Second Color Readout
 	Second transparency background color
+	Sections
 	Seed
 	Segment Count:
 	Select All Layers
@@ -4206,11 +4376,14 @@
 	Select and Mask…
 	Select characters within one line
 	Select folder
+	Select location to save processed images
 	Select text to apply a character style
 	Select the Mixer Brush to change its settings.
+	Select the brush to delete first.
 	Select the crop presets to delete
 	Select the crop presets to delete:
 	Select the font style
+	Select the images to process
 	Selected
 	Selected Adjustments
 	Selected Areas
@@ -4268,6 +4441,7 @@
 	Set 9
 	Set Auto Rotation
 	Set Black Point
+	Set Cache Levels to 2 or higher for optimum GPU performance.
 	Set Colors
 	Set Data Points…
 	Set Frame stroke type
@@ -4334,6 +4508,7 @@
 	Shadow Amount
 	Shadow Clipping Warning (U)
 	Shadow Color
+	Shadow Highlight Settings
 	Shadow Intensity
 	Shadow Mode
 	Shadow Opacity
@@ -4351,6 +4526,8 @@
 	Shape Burst
 	Shape Dynamics
 	Shape Layer
+	Shape Layer Via Copy
+	Shape Layer Via Cut
 	Shape Name
 	Shape preview
 	Shape properties
@@ -4380,7 +4557,9 @@
 	Shift and Alt change the move options.
 	Shift and Option change the move options.
 	Shift constrains it to 45 degree steps.
+	Shift, Alt and Ctrl add options.
 	Shift, Alt and Ctrl change the selection options.
+	Shift, Option and Command add options.
 	Shift, Option and Command change the selection options.
 	Shine
 	Shortcut removed.
@@ -4440,6 +4619,7 @@
 	Show layer bounds on hover
 	Show layer mask badges
 	Show menu colors
+	Show more options
 	Show only crosshair while painting
 	Show or hide the Notes panel
 	Show or hide the painted mask areas
@@ -4455,6 +4635,7 @@
 	Show transformation values
 	Show/Hide All Panels
 	Show/Hide Panels
+	Shows how the graphics card is used and chooses the graphics interface PhotoCraft draws through.
 	Shows just a crosshair during a stroke, which keeps large brushes responsive.
 	Shrinkwrap Canvas on Save
 	Shutter Speed
@@ -4489,9 +4670,14 @@
 	Slices are locked (View › Lock Slices)
 	Slovak
 	Slovenian
+	Slowest in the window, per frame:
+	Slowest operations:
 	Small List
 	Small Thumbnail
 	Small Thumbnails
+	Smaller File
+	Smaller File is not available for this color mode and bit depth. Turn on Convert to sRGB to use it.
+	Smaller File requires Metadata: None and Embed Color Profile off.
 	Smart Filter
 	Smart Filters
 	Smart Object
@@ -4558,7 +4744,9 @@
 	Sort By Name
 	Sort by Tool
 	Source 1
+	Source 1 Layer
 	Source 2
+	Source 2 Layer
 	Source Channel
 	Source Files
 	Source Folder
@@ -4636,6 +4824,7 @@
 	Start Y
 	Starting Serial Number
 	Starting serial
+	Startup
 	Statistics…
 	Status Information
 	Std Dev:
@@ -4739,6 +4928,8 @@
 	Symmetry Off
 	Symmetry type
 	Synchronize
+	System (Mac OS)
+	System (Windows)
 	System Info
 	System Info…
 	System alerts (always active)
@@ -4746,6 +4937,7 @@
 	System title bar
 	TIFF
 	TIFF Options
+	TIFF Options:
 	Tab Group
 	Table Order
 	Tablet
@@ -4755,6 +4947,7 @@
 	Take the shortcut from the other command and select it
 	Tamil
 	Targa Options
+	Targa Options:
 	Target Channel 3
 	Target Channel 4
 	Target Channel 5
@@ -4780,6 +4973,7 @@
 	Tetrahedral
 	Text Anti-aliasing
 	Text Engine
+	Text File
 	Text File (*.TXT)
 	Text Layer
 	Text Only
@@ -4807,6 +5001,8 @@
 	The GPU compositor wasn't used: {reason}
 	The History Brush source was deleted: set a new source in the History panel
 	The Image Processor settings file is too large.
+	The Layers panel filter hides this layer, so it is not selected.
+	The Magic Eraser does not work on channels. Leave Quick Mask, then click again.
 	The New Tool Preset dialog is already open for another tool. Close it first.
 	The PDF has {count} pages in the page range; pages {first} to {last} are placed (the page limit is {limit})
 	The Record Again command changed.
@@ -4816,17 +5012,24 @@
 	The action or insertion command changed. Request Insert Menu Item again.
 	The actions changed. Request Record Again again.
 	The actions changed. Request Replace Actions again.
+	The active adjustment layer has no layer mask to paint on. Add a layer mask first.
 	The active document changed while Check Spelling was open
 	The active document changed. Return to the original document or reopen the dialog.
 	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels
 	The adjustment target is missing or unavailable.
+	The autosave interval is available.
+	The autosave interval is disabled.
+	The bleed the document already contains on every side. The trim is the page without it.
 	The brush outline marks the whole area the brush covers.
 	The brush outline marks where the brush paints at half strength.
 	The brush presets changed. Please request deletion again.
 	The canvas is shown as sRGB. Choose a monitor profile in Edit › Color Settings.
 	The canvas on {display} is shown as sRGB. Choose a monitor profile in Edit › Color Settings.
+	The clipboard holds no image
 	The color of the line that joins a smoothed stroke to the pointer.
 	The color of the preview shown while you edit a brush.
+	The colors are converted to this profile in the PDF. The document is not changed.
+	The colors keep the document's profile, embedded in the PDF. The printer converts them.
 	The command "Color Balance" is not currently available.
 	The command 'Select' is not currently available
 	The command permissions changed. Choose the command again.
@@ -4834,8 +5037,11 @@
 	The command permissions changed. Request Record Again again.
 	The current gradient (pick one in Window › Gradients)
 	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.
+	The description was typed for a document that is closed, so it was not written and nothing was printed.
+	The description was typed for another document, so it was not written and nothing was printed.
 	The destination document is no longer open. Choose another one.
 	The dialog names no action
+	The document changed before it could be flattened.
 	The document changed. Choose Convert to Point Text again.
 	The document changed. Choose the image mode again.
 	The document changed. Drag the mask again to replace it.
@@ -4845,6 +5051,7 @@
 	The document changed. Place the scale marker again.
 	The document changed. Please choose Clear All again.
 	The document changed. Please convert the smart object again.
+	The document changed. Please request deletion again.
 	The document changed. Request Record Again again.
 	The document does not have an embedded colour profile. Working space: {working}.
 	The document has an embedded colour profile that does not match the working space.\nEmbedded: {embedded}\nWorking: {working}
@@ -4861,13 +5068,19 @@
 	The document “{name}” does not have an embedded {mode} profile.
 	The document “{name}” has an embedded color profile that does not match the current {mode} working space.
 	The document “{name}” may be damaged.
+	The document's ICC profile could not be embedded in the PDF.
+	The document's profile ({profile}) can't describe its colors. Choose another with Edit > Assign Profile and save again.
+	The document's profile ({profile}) is ICC version {version}, which {standard} can't embed. Convert the colors, or save PDF/X-4.
+	The document's size, color profile or spot channels changed while the PDF options were open. Save again to check them.
 	The estimate is above 8 GiB and the available memory is unknown, so this process or browser tab may run out of memory. You can still try to open it.
+	The export format changed. Choose Export again to select a destination.
 	The exported brush data could not be read.
 	The exported gradient data could not be read.
 	The fastest and the softest, with color fringing on fine detail.
 	The fastest and the softest, with colour fringing on fine detail.
 	The file could not be opened.
 	The file could not be saved.
+	The file extension must match the selected export format.
 	The file is empty: it has no first line of variable names.
 	The file is reserved by another editor.
 	The file was written. PhotoCraft could not renew its update claim: {error}
@@ -4878,16 +5091,21 @@
 	The gradient the Gradient tool paints with
 	The gradients could not be exported.
 	The graphics interface PhotoCraft draws through; Auto picks one that works here. Applies at next launch.
+	The image is larger than the file. Enter a smaller size or header.
+	The image is saved flattened, without layers, type or transparency. Keep the document as .pcraft or .psd to edit it later.
+	The ink values of the document are kept.
 	The keyboard shortcut set was not imported: {error}
 	The keyboard shortcuts were not saved: {error}
 	The layer is not a filter layer.
 	The layer or its mask changed. Drag the mask onto the Trash again.
 	The layers don't overlap enough to find an alignment. Images meant to be aligned should overlap by about 40%.
 	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.
+	The log file could not be created: {error}
 	The measurement scale changed. Place the scale marker again.
 	The menu set was not deleted: {error}
 	The menu set was not saved: {error}
 	The menus were not saved: {error}
+	The most memory PhotoCraft may use for open documents, their History and its caches. The oldest History states go when a document needs more. Applies at once; the memory is not reserved in advance.
 	The most memory each open document may use for its pixels and History, in MB. Applies at once.
 	The name '{name}' is not a variable in the current document.
 	The name in the save dialog was “{name}”.
@@ -4896,9 +5114,13 @@
 	The path changed, so the transform wasn't applied.
 	The path was discarded
 	The path was kept as the Work Path
+	The performance report is ready. The file is plain text, so you can read it before you share it, for example in a bug report.
+	The performance report needs the desktop app.
+	The performance report stopped because of an internal error.
 	The picker did not return a data file.
 	The plug-in {id} is not installed.
 	The preference could not be saved: {error}
+	The report holds the measured times, your processor, memory, graphics card and system version, the settings you changed, your plug-ins, and the size and layer count of open documents.
 	The saved RAW color profile is unavailable. The image opened in Display P3.
 	The selected character has no alternates in its font
 	The selected components have no width or height to resize
@@ -4924,6 +5146,7 @@
 	The value entered is not a valid number.
 	The video layer changed before it could be converted.
 	The warp changed before its grid could be changed.
+	The {set} set could not be loaded: its file was not found.
 	There are no measurement data points currently enabled for the {source}.
 	There are no options for this HDR Toning method
 	There are no workspaces to delete. The current workspace and the built-in workspaces cannot be deleted.
@@ -4944,7 +5167,9 @@
 	This bleed does not fit the print layout.
 	This command is unavailable because the target layer is hidden.
 	This command is unavailable while a Perspective Crop is pending.
+	This command isn't available in Quick Mask mode. Leave Quick Mask first.
 	This custom shape can't be added to a shape layer with a path operation: choose New Layer
+	This custom shape can't be added to a shape layer with a path operation: choose New Layer and start the drag without Shift or Alt
 	This document's layers need {needed} but may hold {budget}: whole-document redraws use the CPU
 	This document's layers: {needed} of {budget} for layers
 	This file does not contain Image Processor settings.
@@ -4956,6 +5181,7 @@
 	This line can't be intersected with the shape layer as one piece: choose New Layer
 	This operation will turn a live shape into a regular path. Continue?
 	This redraw took {seconds} s on the CPU.
+	This save was asked to keep the spot plates, and {standard} has none. Choose None to keep them.
 	This selection isn't available in Quick Mask mode. Leave Quick Mask first.
 	This session: {reason}
 	This shape can't be created
@@ -4970,6 +5196,7 @@
 	Thumbnail Contents
 	Thumbnail Size
 	Thumbnail size (smallest: list)
+	Tiff Layers
 	Tight Curl
 	Tight Long
 	Tight Medium
@@ -5012,6 +5239,7 @@
 	Toggle visibility
 	Toggle visibility of count group
 	Tolerance for choosing related colors
+	Tone
 	Tone Curve
 	Tone Histogram
 	Tone:
@@ -5068,7 +5296,9 @@
 	Trim…
 	TrueType font
 	Turkish
+	Turn on Use Graphics Processor to change these settings.
 	Turn on to ignore adjustment layers when healing
+	Turn the overlay on or off to quickly see the affected areas
 	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.
 	Turns the view without changing the image.
 	Twirl Clockwise
@@ -5083,6 +5313,7 @@
 	Type mask
 	Type transform
 	Type units
+	U.S. Paper
 	UI font size
 	UI scale
 	URLs
@@ -5110,6 +5341,7 @@
 	Unix
 	Unlink
 	Unlink Layer Mask
+	Unlink Vector Mask
 	Unlink the mask from the layer
 	Unlock: picking a preset replaces these settings
 	Unlocked
@@ -5148,10 +5380,13 @@
 	Use Filename as Caption
 	Use First Column For Data Set Names
 	Use Global Light
+	Use Graphics Processor
 	Use Legacy
 	Use Legacy Channel Shortcuts
 	Use Legacy Undo Shortcuts
+	Use Less Memory
 	Use Measurement Scale
+	Use More Memory
 	Use Open Documents
 	Use Open Images
 	Use Pattern
@@ -5163,6 +5398,7 @@
 	Use Selection in Target to Calculate Adjustment
 	Use a folder
 	Use additional plugins folder
+	Use an indexed PNG with up to 256 colors.
 	Use esc to commit
 	Use finite lengths and a positive pattern total
 	Use gpu
@@ -5307,6 +5543,7 @@
 	White Clip
 	White Matte
 	White balance
+	White clip
 	Whole Word
 	Whole Word Only
 	Wide Blurry
@@ -5326,6 +5563,7 @@
 	Working Black Plate
 	Working CMY Plate
 	Working CMY Plates
+	Working CMYK: {profile}
 	Working Cmyk
 	Working Cyan Plate
 	Working Gray
@@ -5348,6 +5586,7 @@
 	Yellow  ·  Blue
 	Yellow Filter
 	Yellows
+	You can also change your scratch disks by holding control-alt when launching PhotoCraft.
 	You can change this choice in Tools preferences.
 	You must choose a destination folder.
 	You must choose a source folder.
@@ -5355,6 +5594,7 @@
 	You must specify a name for the shape.
 	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.
 	ZIP
+	ZIP (lossless)
 	ZigZag
 	ZigZag…
 	Zigzag
@@ -5375,6 +5615,7 @@
 	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it
 	art history brush
 	auto
+	background eraser
 	black
 	blue
 	blur tool
@@ -5388,6 +5629,7 @@
 	current
 	dodge tool
 	eraser
+	export canvas exceeds the render limit; choose a smaller canvas
 	f-Stop:
 	fallback
 	gradient tool
@@ -5396,6 +5638,7 @@
 	green
 	healing brush
 	image file path
+	image is too large for indexed PNG conversion; choose a smaller image size
 	in
 	it is a folder, not a file; drop the files inside it instead
 	it was not opened from a file
@@ -5431,6 +5674,7 @@
 	px
 	red
 	red eye removal tool
+	remove tool
 	sRGB
 	seconds
 	set in Print Settings…
@@ -5455,12 +5699,16 @@
 	width
 	yellow
 	{added}, {removed} subtracted
+	{app} Edit Log
 	{char} is an invalid shortcut.  You can only use A-Z for tool shortcuts.
 	{count} stored slices past the first {max} were ignored
+	{error} The path a save wrote stays in the document: Edit › Undo, once it can, takes it back.
 	{error} and {n} more
+	{file} could not be loaded.
 	{file} is not a gradient library (.grd)
 	{file} is not a style library (.asl)
 	{file} is not a tool preset file.
+	{format} can't keep everything this document has. Use File › Save a Copy to save it as {format}.
 	{index} of {total}
 	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.
 	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.
@@ -5471,6 +5719,7 @@
 	{label} is writing the file and can no longer be canceled
 	{label} is writing the file and can no longer be cancelled
 	{log} ({path}): {error}
+	{mb} MB ({percent}%)
 	{message} (notes: {n}; {warning})
 	{message} ({note})
 	{message} into “{group}”
@@ -5483,6 +5732,7 @@
 	{name} Folder
 	{name} Properties
 	{name} can't keep everything in this document
+	{name} changed on disk and can't be read: {error}
 	{name} could not be read as an ICC profile: {error}
 	{name} is not a device link profile.
 	{name} is not an abstract profile.
@@ -5507,13 +5757,19 @@
 	{shortcut} assigned.
 	{shortcut} is already in use by {commands} and will be removed from it when you click OK.
 	{shortcut} is reserved by the system and can't be assigned.
+	{side} pixel icon
 	{size} (was {old})
+	{size}GB
+	{standard} needs an ICC version 2 or 4 profile. Choose the printer's profile as the destination.
+	{standard} needs an ICC version 2 profile. Choose the printer's profile as the destination, or save PDF/X-4.
+	{tool} (click and hold to reveal)
 	{verb} {mask} {layer}
 	{w} px x {h} px ({ppi} ppi)
 	{w} {unit} x {h} {unit} ({ppi} ppi)
 	{zoom}%
 	°
 	“{name}” already exists. Replace it?
+	“{name}” changed on disk. Reload it?
 	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?
 	…and {n} more
 	↑↓ navigate   {key} run   esc close
@@ -5541,6 +5797,7 @@
 @plural	Updated {n} linked smart object changed on disk|Updated {n} linked smart objects changed on disk
 @plural	{n} action file loaded|{n} action files loaded
 @plural	{n} action|{n} actions
+@plural	{n} character style loaded|{n} character styles loaded
 @plural	{n} document|{n} documents
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.
@@ -5553,6 +5810,8 @@
 @plural	{n} slice|{n} slices
 @plural	{n} step has no PhotoCraft equivalent yet|{n} steps have no PhotoCraft equivalent yet
 @plural	{n} step with no Photoshop equivalent left out|{n} steps with no Photoshop equivalent left out
+@plural	{n} style in this file is a duplicate: the document already has a style with its name.|{n} styles in this file are duplicates: the document already has styles with their names.
+@plural	{n} style is unique and will be added.|{n} styles are unique and will be added.
 @plural	{n} type style loaded|{n} type styles loaded
 @plural	{n} was kept as the document has it|{n} were kept as the document has them
 @plural	{size} byte on disk|{size} bytes on disk
